@@ -1,7 +1,7 @@
 // Offline-Betrieb: sofort aus dem Speicher antworten, im Hintergrund aktualisieren.
 // Die Haken liegen in localStorage und sind davon nicht betroffen.
-const CACHE = "leseplan-1";
-const DATEIEN = ["./", "index.html", "plan.js", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
+const CACHE = "leseplan-2";
+const DATEIEN = ["./", "index.html", "plan.js", "quiz-01.js", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(DATEIEN)).then(() => self.skipWaiting()));
