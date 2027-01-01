@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bibelleseplan</title>
+<meta name="theme-color" content="#eef1f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#10131c" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-title" content="Leseplan">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>
+:root{
+  --bg:#eef1f6; --flaeche:#fff; --text:#1b2236; --leise:#59627a; --linie:#d6dce8;
+  --akzent:#2f3f8f; --auf-akzent:#fff;
+  --morgen:#ffe3a1; --morgen-text:#493300; --abend:#2f3f8f; --abend-text:#fff;
+  --serif:Georgia,"Noto Serif","Times New Roman",serif;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#10131c; --flaeche:#1a1f2d; --text:#e9ecf5; --leise:#a1aac2; --linie:#2d3448;
+  --akzent:#a9b7ff; --auf-akzent:#141a3a;
+  --morgen:#f0c868; --morgen-text:#2e2000; --abend:#36469a; --abend-text:#fff;
+}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--akzent);outline-offset:2px}
+main{max-width:560px;margin:0 auto;padding:calc(18px + env(safe-area-inset-top)) 18px calc(96px + env(safe-area-inset-bottom))}
+h1,h2,p{margin:0}
+h1{font:400 34px/1.15 var(--serif)}
+h2{font-size:17px;font-weight:650}
+.leise{color:var(--leise)}
+svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+.tag{display:flex;align-items:center;gap:8px;margin-bottom:20px}
+.tag>div{flex:1;min-width:0}
+.rund{width:46px;height:46px;border-radius:50%;border:1px solid var(--linie);background:var(--flaeche);display:grid;place-items:center;padding:0}
+.rund:disabled{opacity:.35;cursor:default}
+
+.lesung{display:flex;align-items:center;gap:16px;width:100%;min-height:132px;padding:20px;margin-bottom:12px;border:0;border-radius:20px;text-align:left}
+.lesung>span:first-child{flex:1;min-width:0}
+.lesung small{display:block;font-size:15px;margin-bottom:4px}
+.lesung b{display:block;font:400 27px/1.2 var(--serif);overflow-wrap:break-word;hyphens:auto}
+.lesung.m{background:var(--morgen);color:var(--morgen-text)}
+.lesung.a{background:var(--abend);color:var(--abend-text)}
+.kreis{width:52px;height:52px;border-radius:50%;border:2.5px solid currentColor;display:grid;place-items:center;flex:none}
+.kreis svg{width:30px;height:30px;stroke-width:3;visibility:hidden}
+[aria-pressed=true] .kreis svg{visibility:visible}
+.lesung.m[aria-pressed=true] .kreis{background:var(--morgen-text);color:var(--morgen);border-color:var(--morgen-text)}
+.lesung.a[aria-pressed=true] .kreis{background:var(--abend-text);color:var(--abend);border-color:var(--abend-text)}
+.zusatz{margin:18px 0 10px}
+
+.block{margin-top:26px}
+.zeile{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.balken{height:10px;border-radius:5px;background:var(--linie);overflow:hidden;margin:10px 0 6px}
+.balken i{display:block;height:100%;background:var(--akzent)}
+.knopf{min-height:48px;padding:10px 18px;border-radius:12px;border:1px solid var(--linie);background:var(--flaeche);font-weight:600}
+.knopf.voll{background:var(--akzent);border-color:var(--akzent);color:var(--auf-akzent)}
+.knopf:disabled{opacity:.5;cursor:default}
+.reihe{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.hinweis{display:flex;align-items:center;gap:12px;padding:14px 14px 14px 18px;border-radius:16px;background:var(--flaeche);border:1px solid var(--linie)}
+.hinweis span{flex:1}
+
+.monate{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:18px 0 24px}
+.monate button{min-height:54px;padding:6px 4px 8px;border-radius:12px;border:1px solid var(--linie);background:var(--flaeche);font-size:15px}
+.monate button[aria-current]{background:var(--akzent);color:var(--auf-akzent);border-color:var(--akzent)}
+.monate small{display:block;font-size:13px;opacity:.85}
+.liste{list-style:none;margin:10px 0 0;padding:0}
+.liste li{display:grid;grid-template-columns:42px 1fr 1fr;gap:8px;align-items:center;padding:5px 0;border-bottom:1px solid var(--linie)}
+.liste .nr{font-weight:650;line-height:1.15}
+.liste .nr small{display:block;font-weight:400;font-size:13px;color:var(--leise)}
+.liste .heute .nr,.liste .heute .nr small{color:var(--akzent)}
+.liste .heute .nr{box-shadow:-10px 0 0 var(--bg),-13px 0 0 var(--akzent)}
+.klein{display:flex;align-items:center;gap:8px;min-height:48px;padding:4px 6px;border:0;border-radius:10px;background:none;text-align:left;font-size:15px;line-height:1.2}
+.klein .kreis{width:26px;height:26px;border-width:2px;color:var(--leise)}
+.klein .kreis svg{width:16px;height:16px;stroke-width:3.5}
+.klein[aria-pressed=true]{color:var(--leise)}
+.klein[aria-pressed=true] .kreis{background:var(--akzent);border-color:var(--akzent);color:var(--auf-akzent)}
+
+section.mehr{padding:20px 0;border-bottom:1px solid var(--linie)}
+section.mehr p{margin-top:6px}
+input[type=date]{min-height:48px;padding:8px 12px;border-radius:12px;border:1px solid var(--linie);background:var(--flaeche)}
+
+nav{position:fixed;inset:auto 0 0;background:var(--flaeche);border-top:1px solid var(--linie);padding-bottom:env(safe-area-inset-bottom)}
+nav div{display:flex;max-width:560px;margin:0 auto}
+nav button{flex:1;min-height:62px;border:0;background:none;color:var(--leise);font-size:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+nav button:focus-visible{outline-offset:-4px}
+nav button[aria-current]{color:var(--akzent);font-weight:650}
+
+dialog{max-width:min(400px,calc(100vw - 36px));border:0;border-radius:20px;padding:22px;background:var(--flaeche);color:var(--text)}
+dialog::backdrop{background:rgba(8,11,22,.55)}
+dialog .reihe{justify-content:flex-end;margin-top:20px}
+#meldung{position:fixed;left:18px;right:18px;bottom:calc(78px + env(safe-area-inset-bottom));max-width:524px;margin:0 auto;padding:13px 16px;border-radius:12px;background:var(--text);color:var(--bg)}
+</style>
+</head>
+<body>
+<main id="inhalt"></main>
+<div id="meldung" role="status" hidden></div>
+<nav aria-label="Bereiche"><div>
+  <button data-tab="heute"><svg viewBox="0 0 24 24"><path d="M12 6c-2.5-2-6-2-9-1v13c3-1 6.500-1 9 1 2.500-2 6-2 9-1V5c-3-1-6.500-1-9 1zM12 6v13"/></svg>Heute</button>
+  <button data-tab="plan"><svg viewBox="0 0 24 24"><path d="M10 6h10M10 12h10M10 18h10M3.500 6l1 1 2-2M3.500 12l1 1 2-2M3.500 18l1 1 2-2"/></svg>Plan</button>
+  <button data-tab="mehr"><svg viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.500"/><circle cx="8" cy="17" r="2.500"/></svg>Einstellungen</button>
+</div></nav>
+<dialog id="dialog"><form method="dialog"><p id="frage"></p><div class="reihe"><button class="knopf" value="nein">Abbrechen</button><button class="knopf voll" value="ja" id="ja"></button></div></form></dialog>
+<input type="file" id="datei" accept=".json,application/json" hidden>
+
+<script src="plan.js"></script>
+<script>
+"use strict";
+const $ = s => document.querySelector(s);
+const SPEICHER = "bibelleseplan:" + PLAN.id;
+const HAKEN = '<span class="kreis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></span>';
+
+/* ── Plan ── */
+const TAGE = PLAN.monate.flatMap((text, m) => text.split("\n").map((z, t) => {
+  const [morgens, abends] = z.split(" | ");
+  return { m, t: t + 1, morgens, abends };
+}));
+const GESAMT = TAGE.length * 2;
+const kapitel = s => {
+  const k = s.split(", ");
+  return (k.length > 1 ? k[0] + "–" + k[k.length - 1] : s).replace("-", "–");
+};
+const teile = ref => { const i = ref.indexOf(" "); return i < 0 ? [ref, ""] : [ref.slice(0, i), " " + kapitel(ref.slice(i + 1))]; };
+const lang = ref => { const [b, k] = teile(ref); return BUECHER[b] + k; };
+const kurz = ref => teile(ref).join("");
+
+/* ── Datum (immer Ortszeit) ── */
+const iso = d => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+const ausIso = s => { const [j, m, t] = s.split("-").map(Number); return new Date(j, m - 1, t); };
+const plus = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
+const heute = () => { const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); };
+const fmt = (d, o) => d.toLocaleDateString("de-DE", o);
+const gueltig = s => typeof s === "string" && /^\d{4}-\d{2}-\d{2}$/.test(s) && +s.slice(0, 4) >= 2000 && iso(ausIso(s)) === s;
+
+/* ── Zustand ── */
+function pruefe(z) {
+  if (!z || !gueltig(z.start) || !Array.isArray(z.gelesen)) return null;
+  return { start: z.start, gelesen: new Set(z.gelesen.filter(k => /^\d{1,3}[ma]$/.test(k) && parseInt(k) < TAGE.length)) };
+}
+let stand = null;
+try { stand = pruefe(JSON.parse(localStorage.getItem(SPEICHER))); } catch {}
+stand = stand || { start: heute().getFullYear() + "-01-01", gelesen: new Set() };
+const alsText = () => JSON.stringify({ plan: PLAN.id, start: stand.start, gelesen: [...stand.gelesen] });
+function sichern() {
+  try { localStorage.setItem(SPEICHER, alsText()); }
+  catch { melde("Speichern ist fehlgeschlagen. Ist der private Modus aktiv?"); }
+}
+
+/* Am 1. Januar begonnen: Plantage liegen auf ihrem Kalendertag, der 29. Februar
+   rückt in Nicht-Schaltjahren auf den 28. Sonst zählt der Plan ab dem Startdatum. */
+let termine = [], nachDatum = new Map();
+function berechne() {
+  const s = ausIso(stand.start), kalender = stand.start.endsWith("-01-01"), j = s.getFullYear();
+  const schalt = new Date(j, 1, 29).getMonth() === 1;
+  termine = TAGE.map((x, i) => !kalender ? plus(s, i) : new Date(j, x.m, x.m === 1 && x.t === 29 && !schalt ? 28 : x.t));
+  nachDatum = new Map();
+  termine.forEach((d, i) => { const k = iso(d); nachDatum.has(k) ? nachDatum.get(k).push(i) : nachDatum.set(k, [i]); });
+}
+berechne();
+
+const offenVor = d => TAGE.flatMap((_, i) => termine[i] < d ? ["m", "a"].map(x => i + x).filter(k => !stand.gelesen.has(k)) : []);
+
+/* ── Ansichten ── */
+let tab = "heute", gezeigt = heute(), monat = null, letzterTag = iso(heute());
+
+function karte(i, x) {
+  const k = i + x, ref = x === "m" ? TAGE[i].morgens : TAGE[i].abends;
+  return `<button class="lesung ${x}" data-k="${k}" aria-pressed="${stand.gelesen.has(k)}"><span><small>${x === "m" ? "Morgens" : "Abends"}</small><b>${lang(ref)}</b></span>${HAKEN}</button>`;
+}
+function zeigeHeute() {
+  const h = heute(), istHeute = iso(gezeigt) === iso(h), ids = nachDatum.get(iso(gezeigt)) || [];
+  const erster = termine[0], letzter = termine[termine.length - 1];
+  const n = stand.gelesen.size, offen = offenVor(h);
+  let s = `<div class="tag"><div><p class="leise">${istHeute ? "Heute, " : ""}${fmt(gezeigt, { weekday: "long" })}</p><h1>${fmt(gezeigt, { day: "numeric", month: "long" })}</h1></div>
+    <button class="rund" data-a="zurueck" aria-label="Vorheriger Tag" ${gezeigt <= erster ? "disabled" : ""}><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="rund" data-a="vor" aria-label="Nächster Tag" ${gezeigt >= letzter ? "disabled" : ""}><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>`;
+  ids.forEach((i, nr) => {
+    if (nr) s += `<h2 class="zusatz">Dazu die Lesungen vom 29. Februar</h2>`;
+    s += karte(i, "m") + karte(i, "a");
+  });
+  if (!ids.length) s += gezeigt < erster
+    ? `<div class="hinweis"><span>Dein Plan beginnt am ${fmt(erster, { day: "numeric", month: "long", year: "numeric" })}.</span><button class="knopf" data-a="zumstart">Ansehen</button></div>`
+    : `<div class="hinweis"><span>Dein Leseplan ist zu Ende. In den Einstellungen startest du einen neuen Durchgang.</span></div>`;
+  if (!istHeute) s += `<div class="reihe"><button class="knopf" data-a="heute">Zurück zu heute</button></div>`;
+  s += `<div class="block"><div class="zeile"><h2>Fortschritt</h2><span>${Math.floor(n / GESAMT * 100)} %</span></div><div class="balken"><i style="width:${n / GESAMT * 100}%"></i></div><p class="leise">${n} von ${GESAMT} Lesungen</p></div>`;
+  if (offen.length) s += `<div class="block hinweis"><span>${offen.length === 1 ? "1 frühere Lesung ist" : offen.length + " frühere Lesungen sind"} noch offen.</span><button class="knopf" data-a="nachholen">Nachholen</button></div>`;
+  return s;
+}
+
+const mKey = d => iso(d).slice(0, 7);
+function zeigePlan() {
+  const gruppen = new Map();
+  termine.forEach((d, i) => { const k = mKey(d); gruppen.has(k) ? gruppen.get(k).push(i) : gruppen.set(k, [i]); });
+  if (!gruppen.has(monat)) monat = gruppen.has(mKey(heute())) ? mKey(heute()) : [...gruppen.keys()][0];
+  const fertig = ids => ids.reduce((a, i) => a + stand.gelesen.has(i + "m") + stand.gelesen.has(i + "a"), 0);
+  let s = `<h1>Plan</h1><div class="monate">`;
+  for (const [k, ids] of gruppen) {
+    const d = termine[ids[0]], voll = fertig(ids) === ids.length * 2;
+    s += `<button data-monat="${k}" ${k === monat ? 'aria-current="true"' : ""} aria-label="${fmt(d, { month: "long", year: "numeric" })}">${fmt(d, { month: "short" }).replace(".", "")}<small>${voll ? "fertig" : Math.floor(fertig(ids) / ids.length / 2 * 100) + " %"}</small></button>`;
+  }
+  const ids = gruppen.get(monat), h = iso(heute());
+  s += `</div><div class="zeile"><h2>${fmt(termine[ids[0]], { month: "long", year: "numeric" })}</h2><span class="leise">${fertig(ids)} von ${ids.length * 2}</span></div><ul class="liste">`;
+  for (const i of ids) {
+    const d = termine[i], knopf = (x, ref) => `<button class="klein" data-k="${i + x}" aria-pressed="${stand.gelesen.has(i + x)}" aria-label="${fmt(d, { day: "numeric", month: "long" })}, ${x === "m" ? "morgens" : "abends"}: ${lang(ref)}">${HAKEN}<span>${kurz(ref)}</span></button>`;
+    s += `<li class="${iso(d) === h ? "heute" : ""}"><span class="nr">${d.getDate()}<small>${fmt(d, { weekday: "short" }).replace(".", "")}</small></span>${knopf("m", TAGE[i].morgens)}${knopf("a", TAGE[i].abends)}</li>`;
+  }
+  return s + "</ul>";
+}
+
+function zeigeMehr() {
+  const offen = offenVor(heute()).length;
+  return `<h1>Einstellungen</h1>
+  <section class="mehr"><h2><label for="start">Beginn des Plans</label></h2><p class="leise">Bei einem Beginn am 1. Januar entspricht jeder Tag dem gedruckten Plan. Bei jedem anderen Datum zählt der Plan ab dort. Deine Haken bleiben erhalten.</p>
+    <div class="reihe"><input type="date" id="start" value="${stand.start}" min="2000-01-01"><button class="knopf" data-a="start">Übernehmen</button></div></section>
+  <section class="mehr"><h2>Frühere Lesungen abhaken</h2><p class="leise">Markiert alles vor heute als gelesen, zum Beispiel wenn du den Plan schon auf Papier begonnen hast.</p>
+    <div class="reihe"><button class="knopf" data-a="alle" ${offen ? "" : "disabled"}>${offen ? offen + (offen === 1 ? " Lesung" : " Lesungen") + " abhaken" : "Nichts offen"}</button></div></section>
+  <section class="mehr"><h2>Sicherung</h2><p class="leise">Deine Haken liegen nur auf diesem Gerät. Mit einer Sicherungsdatei kannst du sie aufbewahren oder auf ein anderes Handy übertragen.</p>
+    <div class="reihe"><button class="knopf" data-a="export">Sicherung speichern</button><button class="knopf" data-a="import">Sicherung laden</button></div></section>
+  <section class="mehr"><h2>Neuer Durchgang</h2><p class="leise">Löscht alle Haken und beginnt am 1. Januar dieses Jahres.</p>
+    <div class="reihe"><button class="knopf" data-a="neu">Neu beginnen</button></div></section>
+  <section class="mehr" style="border:0"><h2>Korrekturen am gedruckten Plan</h2><p class="leise">6. Februar: Matthäus 23,23–39 statt 23–29. 13. Mai: Johannes 3,19–36 statt 19–38. Ohne Schalttag stehen die Lesungen vom 29. Februar mit am 28.</p></section>`;
+}
+
+function zeige(oben) {
+  $("#inhalt").innerHTML = { heute: zeigeHeute, plan: zeigePlan, mehr: zeigeMehr }[tab]();
+  document.querySelectorAll("nav button").forEach(b => b.dataset.tab === tab ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current"));
+  if (oben) scrollTo(0, 0);
+}
+
+/* ── Bedienung ── */
+let uhr;
+function melde(t) { const m = $("#meldung"); m.textContent = t; m.hidden = false; clearTimeout(uhr); uhr = setTimeout(() => m.hidden = true, 4000); }
+function frage(text, ja) {
+  const d = $("#dialog"); $("#frage").textContent = text; $("#ja").textContent = ja; d.returnValue = ""; d.showModal();
+  return new Promise(r => d.addEventListener("close", () => r(d.returnValue === "ja"), { once: true }));
+}
+async function exportiere() {
+  const name = `bibelleseplan-${iso(heute())}.json`, datei = new File([alsText()], name, { type: "application/json" });
+  // Auf dem iPhone ist das Teilen-Menü der verlässliche Weg, eine Datei abzulegen.
+  if (/iPhone|iPad/.test(navigator.userAgent) && navigator.canShare && navigator.canShare({ files: [datei] })) {
+    try { await navigator.share({ files: [datei] }); return; } catch (e) { if (e.name === "AbortError") return; }
+  }
+  const a = document.createElement("a"); a.href = URL.createObjectURL(datei); a.download = name; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+  melde("Sicherung als " + name + " gespeichert.");
+}
+$("#datei").addEventListener("change", async e => {
+  const f = e.target.files[0]; e.target.value = "";
+  if (!f) return;
+  let neu = null;
+  try { const z = JSON.parse(await f.text()); if (z.plan === PLAN.id) neu = pruefe(z); } catch {}
+  if (!neu) return melde("Das ist keine gültige Sicherung dieses Leseplans.");
+  if (!await frage(`Sicherung laden (gelesen: ${neu.gelesen.size})? Dein jetziger Stand (gelesen: ${stand.gelesen.size}) wird ersetzt.`, "Laden")) return;
+  stand = neu; berechne(); sichern(); gezeigt = heute(); monat = null; zeige(); melde("Sicherung geladen.");
+});
+
+const AKTION = {
+  zurueck() { gezeigt = plus(gezeigt, -1); zeige(); },
+  vor() { gezeigt = plus(gezeigt, 1); zeige(); },
+  heute() { gezeigt = heute(); zeige(true); },
+  zumstart() { gezeigt = termine[0]; zeige(true); },
+  nachholen() { gezeigt = termine[parseInt(offenVor(heute())[0])]; zeige(true); },
+  start() {
+    const v = $("#start").value;
+    if (!gueltig(v)) return melde("Bitte ein gültiges Datum wählen.");
+    stand.start = v; berechne(); sichern(); gezeigt = heute(); monat = null; zeige();
+    melde("Der Plan beginnt am " + fmt(ausIso(v), { day: "numeric", month: "long", year: "numeric" }) + ".");
+  },
+  async alle() {
+    const o = offenVor(heute());
+    if (!await frage(`${o.length} frühere Lesungen als gelesen markieren?`, "Abhaken")) return;
+    o.forEach(k => stand.gelesen.add(k)); sichern(); zeige(); melde("Alle früheren Lesungen sind abgehakt.");
+  },
+  export: exportiere,
+  import() { $("#datei").click(); },
+  async neu() {
+    if (!await frage(`Alle Haken löschen und neu beginnen? Das lässt sich nicht rückgängig machen.`, "Löschen")) return;
+    stand = { start: heute().getFullYear() + "-01-01", gelesen: new Set() }; berechne(); sichern(); gezeigt = heute(); monat = null; zeige(true); melde("Neuer Durchgang begonnen.");
+  }
+};
+document.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  const { k, a, monat: m, tab: t } = b.dataset;
+  if (k) {
+    stand.gelesen.has(k) ? stand.gelesen.delete(k) : stand.gelesen.add(k);
+    sichern(); zeige(); $(`[data-k="${k}"]`).focus({ preventScroll: true });
+    if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+  } else if (m) { monat = m; zeige(); $(`[data-monat="${m}"]`).focus({ preventScroll: true }); }
+  else if (t) { if (t === "heute") gezeigt = heute(); tab = t; zeige(true); }
+  else if (a) { AKTION[a](); const n = $(`[data-a="${a}"]`); if (n && !$("#dialog").open) n.focus({ preventScroll: true }); }
+});
+// Nach Mitternacht beim Zurückkehren auf den neuen Tag springen
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden && iso(heute()) !== letzterTag) { letzterTag = iso(heute()); gezeigt = heute(); zeige(); }
+});
+
+zeige();
+if ("serviceWorker" in navigator && location.protocol !== "file:") navigator.serviceWorker.register("sw.js").catch(() => {});
+</script>
+</body>
+</html>
