@@ -385,4 +385,460 @@ Welcher Sohn verging sich an Bilha, der Nebenfrau seines Vaters? | Ruben | Simeo
 Wer begrub Isaak? | Esau und Jakob | Jakob allein | Esau und Ismael | Josef und Benjamin | Die versöhnten Brüder standen gemeinsam am Grab, wie einst Isaak und Ismael. | 1. Mose 35,28–29; 25,9
 Wie viele Söhne Jakobs werden am Ende aufgezählt? | Zwölf | Zehn | Elf | Dreizehn | Auf sie gehen die Stämme Israels zurück. | 1. Mose 35,22–26
 Was bestätigt Gott Jakob in Bethel noch einmal? | Den Namen Israel und die Verheißung des Landes | Den Sieg über alle Städte Kanaans | Die baldige Rückkehr nach Haran | Die Herrschaft über seinen Bruder Esau | Damit gilt Abrahams Verheißung ausdrücklich auch ihm. | 1. Mose 35,10–12
+
+# Mt 10,21-42
+Wer wird nach Jesu Worten gerettet werden? | Wer bis ans Ende ausharrt | Wer rechtzeitig flieht | Wer viele Wunder tut | Wer vor Gericht schweigt | Jesus bereitet die Zwölf auf Verfolgung vor, auch in der eigenen Familie. | Matthäus 10,21–22
+Wen sollen die Jünger fürchten? | Den, der Leib und Seele verderben kann | Die, welche nur den Leib töten können | Die Statthalter und Könige der Völker | Die Dämonen, die in der Wüste wohnen | Gottesfurcht befreit von der Menschenfurcht. | Matthäus 10,28
+Welche kleinen Tiere nennt Jesus als Beispiel für Gottes Fürsorge? | Sperlinge | Ameisen | Bienen | Lämmer | Keiner fällt ohne den Vater zur Erde, und ihr seid mehr wert als viele. | Matthäus 10,29–31
+Was ist bei den Jüngern sogar gezählt? | Die Haare auf dem Kopf | Die Tage der Reise | Die Worte ihrer Predigt | Die Schritte auf dem Weg | Das Bild zeigt, wie genau Gott seine Kinder kennt. | Matthäus 10,30
+Was tut Jesus für den, der sich vor den Menschen zu ihm bekennt? | Er bekennt sich zu ihm vor dem Vater | Er befreit ihn sofort aus aller Gefahr | Er macht ihn zum Führer über andere | Er schenkt ihm ein langes Leben | Das Umgekehrte gilt auch für das Verleugnen. | Matthäus 10,32–33
+Was ist Jesus nach eigenen Worten nicht gekommen zu bringen? | Frieden, sondern das Schwert | Das Schwert, sondern Frieden | Feuer, sondern Wasser | Gesetz, sondern Freiheit | Gemeint ist die Scheidung, die sein Anspruch bis in Familien hinein auslöst. | Matthäus 10,34–36
+Wer sein Leben um Jesu willen verliert, der … | … wird es finden | … wird es bereuen | … wird vergessen | … wird gerichtet | Davor steht der Aufruf, das Kreuz auf sich zu nehmen. | Matthäus 10,38–39
+Welche kleine Tat wird nicht unbelohnt bleiben? | Einem Jünger einen Becher Wasser zu geben | Einem Fremden den Weg zum Tempel zu zeigen | Einem Kind ein Stück Brot abzugeben | Einem Kranken die Füße zu waschen | Wer die Jünger aufnimmt, nimmt Jesus auf. | Matthäus 10,40–42
+
+# 1Mo 36
+Welchen anderen Namen trägt Esau? | Edom | Seir | Amalek | Moab | Er klingt an das Hebräische für „rot“ an, passend zum roten Gericht. | 1. Mose 36,1; 25,30
+Warum zog Esau von Jakob weg ins Gebirge Seir? | Ihr Besitz war zu groß für dasselbe Land | Jakob hatte ihn aus dem Land vertrieben | Ihr Streit war wieder offen ausgebrochen | Eine Hungersnot zwang ihn dazu | So ähnlich war es einst bei Abram und Lot. | 1. Mose 36,6–8; 13,6
+Welcher spätere Feind Israels stammt von einem Enkel Esaus ab? | Amalek | Goliat | Pharao | Sanherib | Amalek war der Sohn des Elifas und der Nebenfrau Timna. | 1. Mose 36,12; 2. Mose 17,8
+
+# 1Mo 37
+Was schenkte Jakob seinem Sohn Josef? | Ein besonderes Gewand | Einen silbernen Becher | Einen Siegelring | Ein eigenes Feld | Die Bevorzugung weckte den Hass der Brüder. | 1. Mose 37,3–4
+Was geschah in Josefs erstem Traum? | Die Garben der Brüder verneigten sich vor seiner | Sieben magere Kühe fraßen sieben fette Kühe auf | Eine Leiter mit Engeln reichte bis zum Himmel | Ein Weinstock mit drei Reben trug reife Trauben | Im zweiten Traum verneigten sich Sonne, Mond und elf Sterne. | 1. Mose 37,7–9
+Welcher Bruder verhinderte, dass Josef sofort getötet wurde? | Ruben | Simeon | Levi | Benjamin | Er wollte ihn heimlich aus der Zisterne retten. | 1. Mose 37,21–22
+Wer schlug vor, Josef zu verkaufen? | Juda | Ruben | Dan | Gad | Der Preis betrug zwanzig Silberstücke. | 1. Mose 37,26–28
+Womit täuschten die Brüder ihren Vater? | Mit Josefs Gewand, in Blut getaucht | Mit einem gefälschten Brief aus Ägypten | Mit einem falschen Zeugen aus Sichem | Mit den Knochen eines wilden Tieres | Jakob, der seinen Vater mit Kleidern und Ziegenfell täuschte, wird ähnlich getäuscht. | 1. Mose 37,31–33
+
+# 1Mo 38
+Wer war Tamar? | Judas Schwiegertochter | Judas Schwester | Jakobs Tochter | Josefs Frau | Ihre beiden Männer, Judas Söhne Er und Onan, waren gestorben. | 1. Mose 38,6–11
+Welche Pfänder überführten Juda als Vater? | Siegel, Schnur und Stab | Ring, Mantel und Schwert | Gürtel, Becher und Beutel | Sandalen, Hut und Messer | Juda sagte: „Sie ist gerechter als ich.“ | 1. Mose 38,18.25–26
+Welcher von Tamars Zwillingen steht im Stammbaum Jesu? | Perez | Serach | Schela | Onan | Serach streckte zuerst die Hand heraus, doch Perez kam vor ihm. | 1. Mose 38,27–30; Matthäus 1,3
+Was hatte Juda Tamar versprochen und dann nicht gehalten? | Die Ehe mit seinem Sohn Schela | Die Rückkehr in ihr Vaterhaus | Ein eigenes Haus in Adullam | Die Hälfte seiner Herde | Er fürchtete, auch der dritte Sohn könnte sterben. | 1. Mose 38,11.14
+
+# Mt 11
+Welche Frage ließ Johannes der Täufer Jesus aus dem Gefängnis stellen? | „Bist du, der da kommen soll?“ | „Wann wirst du mich befreien?“ | „Warum fasten deine Jünger nicht?“ | „Wer hat dir diese Macht gegeben?“ | Jesus verweist auf das, was die Boten hören und sehen. | Matthäus 11,2–4
+Womit beantwortet Jesus diese Frage? | Blinde sehen, Lahme gehen, Arme hören die gute Botschaft | Der Tempel wird neu gebaut, und die Römer müssen weichen | Das Gesetz ist erfüllt, und die Priester haben zugestimmt | Engel sind erschienen, und der Himmel hat sich verfinstert | Damit spielt er auf Verheißungen bei Jesaja an. | Matthäus 11,5; Jesaja 35,5–6; 61,1
+Mit welchem Propheten setzt Jesus Johannes gleich? | Elia | Jeremia | Jona | Samuel | Maleachi hatte sein Kommen angekündigt. | Matthäus 11,14; Maleachi 3,23
+Wer ist nach Jesus größer als Johannes der Täufer? | Der Kleinste im Himmelreich | Der Älteste der Propheten | Der Hohepriester im Tempel | Der Treueste der Zwölf | Dabei nennt er Johannes den Größten unter den von Frauen Geborenen. | Matthäus 11,11
+Über welche Städte rief Jesus sein Wehe aus? | Chorazin, Betsaida und Kapernaum | Jerusalem, Jericho und Bethlehem | Tyrus, Sidon und Sodom | Nazareth, Kana und Tiberias | Sie hatten die meisten Wunder gesehen und kehrten doch nicht um. | Matthäus 11,20–24
+Ergänze: „Kommt her zu mir, alle, die ihr mühselig und beladen seid; …“ | „… ich will euch Ruhe geben“ | „… ich will euch reich machen“ | „… ich will euch lehren“ | „… ich will für euch beten“ | Manche Übersetzungen sagen „erquicken“. | Matthäus 11,28
+Wie beschreibt Jesus sich selbst, als er von seinem Joch spricht? | Sanftmütig und von Herzen demütig | Streng, aber gerecht zu allen | Stark und mächtig im Kampf | Weise und reich an Erfahrung | Darum ist sein Joch sanft und seine Last leicht. | Matthäus 11,29–30
+Wem hat der Vater verborgene Dinge offenbart? | Den Unmündigen | Den Weisen | Den Mächtigen | Den Priestern | Jesus preist den Vater gerade dafür. | Matthäus 11,25
+
+# 1Mo 39
+Wer kaufte Josef in Ägypten? | Potifar | Pharao | Der Mundschenk | Der Priester von On | Er war ein hoher Beamter des Pharao und Oberster der Leibwache. | 1. Mose 39,1
+Welcher Satz zieht sich durch das ganze Kapitel? | „Der HERR war mit Josef“ | „Josef weinte bitterlich“ | „Josef dachte an seinen Vater“ | „Der HERR prüfte Josef“ | Er gilt im Haus Potifars genauso wie im Gefängnis. | 1. Mose 39,2.21.23
+Womit begründete Josef sein Nein gegenüber Potifars Frau? | Es wäre eine Sünde gegen Gott | Er war schon mit einer anderen verlobt | Er hatte Angst vor der Strafe | Sein Vater hatte es ihm verboten | Auch das Vertrauen seines Herrn wollte er nicht missbrauchen. | 1. Mose 39,8–9
+Was ließ Josef zurück, als er floh? | Sein Gewand | Seinen Ring | Seine Sandalen | Seinen Gürtel | Wieder wird ein Kleidungsstück zum falschen Beweis gegen ihn. | 1. Mose 39,12–18
+Was geschah mit Josef im Gefängnis? | Er bekam Aufsicht über die Gefangenen | Er wurde in Ketten ganz allein gehalten | Er floh mit zwei anderen Gefangenen | Er wurde schon am dritten Tag entlassen | Der Aufseher kümmerte sich um nichts mehr, was Josef anvertraut war. | 1. Mose 39,22–23
+Potifar segnete den Hebräer, und darum ging es Josef gut. | falsch | Umgekehrt: Der HERR segnete Potifars Haus um Josefs willen. | 1. Mose 39,5
+
+# 1Mo 40
+Welche beiden Hofbeamten saßen mit Josef im Gefängnis? | Mundschenk und Bäcker | Schreiber und Koch | Hirte und Gärtner | Wächter und Bote | Beide träumten in derselben Nacht. | 1. Mose 40,1–5
+Wem schreibt Josef die Deutung von Träumen zu? | Gott allein | Den Sterndeutern | Seiner eigenen Weisheit | Seinem Vater Jakob | Das wiederholt er später auch vor dem Pharao. | 1. Mose 40,8; 41,16
+Wofür standen die drei Reben im Traum des Mundschenks? | Drei Tage | Drei Jahre | Drei Könige | Drei Becher | Nach drei Tagen war er wieder im Amt. | 1. Mose 40,12–13
+Was geschah mit dem Bäcker? | Er wurde gehängt | Er wurde begnadigt | Er konnte fliehen | Er blieb im Gefängnis | Im Traum hatten Vögel aus seinem Korb gefressen. | 1. Mose 40,16–22
+Worum bat Josef den Mundschenk? | Ihn beim Pharao zu erwähnen | Ihm heimlich Brot zu bringen | Seinen Vater zu benachrichtigen | Ihm den Schlüssel zu beschaffen | Der Mundschenk vergaß ihn jedoch. | 1. Mose 40,14.23
+An welchem Tag ließ der Pharao beide Beamten holen? | An seinem Geburtstag | Am Neujahrstag | Am Tag der Ernte | Am Krönungstag | Er gab an diesem Tag ein Festmahl für seine Diener. | 1. Mose 40,20
+
+# Mt 12,1-23
+Was taten die Jünger am Sabbat im Kornfeld? | Sie rissen Ähren ab und aßen | Sie halfen bei der Ernte | Sie lagerten und schliefen | Sie verkauften Getreide | Die Pharisäer sahen darin verbotene Arbeit. | Matthäus 12,1–2
+Auf wen verweist Jesus, um seine Jünger zu verteidigen? | Auf David und die Schaubrote | Auf Mose und das Manna | Auf Elia und die Raben | Auf Salomo und den Tempel | David aß in der Not, was nur den Priestern erlaubt war. | Matthäus 12,3–4; 1. Samuel 21,7
+Als was bezeichnet sich Jesus in diesem Streit? | Als Herr über den Sabbat | Als Priester des Tempels | Als Lehrer der Pharisäer | Als Sohn des Josef | Hier ist Größeres als der Tempel. | Matthäus 12,6.8
+Mit welchem Beispiel begründet Jesus die Heilung am Sabbat? | Mit einem Schaf, das in eine Grube fällt | Mit einem Ochsen, der den Pflug zieht | Mit einem Kind, das nach Brot ruft | Mit einem Hirten, der einen Wolf jagt | Ein Mensch ist viel mehr wert als ein Schaf. | Matthäus 12,11–12
+Was heilte Jesus am Sabbat in der Synagoge? | Eine verdorrte Hand | Ein blindes Auge | Einen lahmen Fuß | Ein taubes Ohr | Danach berieten die Pharisäer, wie sie ihn umbringen könnten. | Matthäus 12,10.13–14
+Ergänze das Jesaja-Wort: „Das geknickte Rohr wird er nicht …“ | „… zerbrechen“ | „… verbrennen“ | „… aufrichten“ | „… verkaufen“ | Der Gottesknecht geht behutsam mit Schwachen um. | Matthäus 12,18–20; Jesaja 42,3
+Was fragte sich das Volk nach der Heilung des blinden und stummen Besessenen? | Ob Jesus der Sohn Davids sei | Ob Jesus vom Teufel komme | Ob Jesus nach Rom gehen werde | Ob Jesus älter als Abraham sei | Die Pharisäer erklären das Wunder gleich darauf ganz anders. | Matthäus 12,22–24
+
+# 1Mo 41
+Wie lange musste Josef nach dem Traum des Mundschenks noch warten? | Zwei Jahre | Drei Tage | Sieben Jahre | Zwölf Jahre | Erst als der Pharao träumte, erinnerte sich der Mundschenk. | 1. Mose 41,1.9–13
+Was sah der Pharao in seinen Träumen? | Kühe und Ähren | Löwen und Adler | Sonne und Sterne | Schlangen und Frösche | Sieben magere verschlangen jeweils sieben fette. | 1. Mose 41,1–7
+Was bedeuteten die Träume? | Sieben gute und dann sieben schlechte Jahre | Sieben Kriege gegen sieben Nachbarvölker | Sieben Söhne und danach sieben Töchter | Sieben Plagen und dann sieben Feste | Beide Träume sagen dasselbe, weil die Sache bei Gott fest beschlossen ist. | 1. Mose 41,25–32
+Was riet Josef dem Pharao? | In den guten Jahren Vorräte anzulegen | Das ganze Volk in ein anderes Land zu führen | Getreide bei den Nachbarn zu kaufen | Die Felder sieben Jahre ruhen zu lassen | Der fünfte Teil der Ernte sollte gesammelt werden. | 1. Mose 41,33–36
+Wie alt war Josef, als er vor dem Pharao stand? | 30 Jahre | 17 Jahre | 40 Jahre | 75 Jahre | Mit 17 war er verkauft worden. | 1. Mose 41,46; 37,2
+Wie hießen Josefs Söhne? | Manasse und Ephraim | Perez und Serach | Gerschom und Eliëser | Nadab und Abihu | Ihre Namen erzählen vom Vergessen des Leids und von Fruchtbarkeit. | 1. Mose 41,50–52
+
+# 1Mo 42
+Wen ließ Jakob nicht mit nach Ägypten ziehen? | Benjamin | Ruben | Juda | Simeon | Er war Rahels zweiter Sohn, und Jakob fürchtete, auch ihn zu verlieren. | 1. Mose 42,4
+Was beschuldigte Josef seine Brüder zu sein? | Kundschafter | Diebe | Sklaven | Mörder | Er erkannte sie, sie aber erkannten ihn nicht. | 1. Mose 42,8–9
+Welcher Traum erfüllte sich, als die Brüder ankamen? | Sie verneigten sich vor Josef | Sie brachten ihm zwölf Garben | Sie sahen eine Himmelsleiter | Sie fanden sieben fette Kühe | Josef dachte an seine Träume von einst. | 1. Mose 42,6.9; 37,7
+Welchen Bruder behielt Josef als Geisel? | Simeon | Ruben | Levi | Juda | Er ließ ihn vor ihren Augen binden. | 1. Mose 42,24
+Wie deuteten die Brüder ihre Not? | Als Strafe für ihre Schuld an Josef | Als Folge einer falschen Reiseroute | Als Zorn der Götter Ägyptens | Als Prüfung ihres Vaters | Josef verstand jedes Wort und weinte. | 1. Mose 42,21–24
+Was fanden die Brüder unterwegs in ihren Säcken? | Ihr Geld | Einen Becher | Josefs Gewand | Leere Krüge | Sie erschraken und fragten: „Was hat Gott uns da getan?“ | 1. Mose 42,27–28
+Warum verstand Josef die Brüder, ohne dass sie es merkten? | Er sprach mit ihnen über einen Dolmetscher | Er hatte sich hinter einem Vorhang versteckt | Ein Diener schrieb ihre Worte für ihn auf | Simeon verriet ihm heimlich alles | So hörte er, wie sie über ihre Schuld an ihm sprachen. | 1. Mose 42,23
+
+# Mt 12,24-50
+Womit widerlegt Jesus den Vorwurf, er treibe Dämonen durch Beelzebul aus? | Ein Reich, das mit sich uneins ist, zerfällt | Beelzebul ist schon vor langer Zeit gestorben | Dämonen gibt es nur bei den Heiden | Der Hohepriester hat es ihm erlaubt | Wenn er durch Gottes Geist austreibt, ist das Reich Gottes schon da. | Matthäus 12,25–28
+Welche Sünde wird nach Jesus nicht vergeben? | Die Lästerung des Geistes | Das Brechen des Sabbats | Das Verleugnen eines Freundes | Der Dienst für die Römer | Gemeint ist die bewusste Verhärtung gegen Gottes offenkundiges Wirken. | Matthäus 12,31–32
+Woran erkennt man einen Baum? | An der Frucht | An der Rinde | An der Wurzel | An den Blättern | Ebenso verraten Worte, wovon das Herz voll ist. | Matthäus 12,33–34
+Wovon müssen Menschen am Tag des Gerichts Rechenschaft geben? | Von jedem unnützen Wort | Von jedem verlorenen Tag | Von jeder Münze | Von jedem bösen Traum | Worte sind für Jesus nicht belanglos. | Matthäus 12,36
+Welches Zeichen kündigt Jesus an? | Das Zeichen des Jona | Das Zeichen des Mose | Das Zeichen des Elia | Das Zeichen des Noah | Jona war drei Tage im Fisch, der Menschensohn wird drei Tage im Schoß der Erde sein. | Matthäus 12,39–40
+Welche Königin stellt Jesus als Vorbild hin? | Die Königin des Südens | Die Königin Ester | Die Königin Isebel | Die Königin Atalja | Sie kam von weit her, um Salomos Weisheit zu hören. | Matthäus 12,42; 1. Könige 10,1
+Wer ist für Jesus Bruder, Schwester und Mutter? | Wer den Willen des Vaters tut | Wer aus Nazareth stammt | Wer von Abraham abstammt | Wer ihn im Haus besucht | Er sagt es, während seine Familie draußen wartet. | Matthäus 12,46–50
+
+# 1Mo 43
+Wer bürgte bei Jakob für Benjamin? | Juda | Ruben | Levi | Simeon | Derselbe Juda hatte einst den Verkauf Josefs vorgeschlagen. | 1. Mose 43,8–9; 37,26–27
+Warum mussten die Brüder noch einmal nach Ägypten? | Das Getreide war aufgebraucht | Josef hatte nach ihnen geschickt | Sie wollten das Geld behalten | Jakob wollte dort wohnen | Ohne Benjamin durften sie aber nicht wiederkommen. | 1. Mose 43,1–5
+Worüber wunderten sich die Brüder bei Tisch? | Sie saßen genau nach ihrem Alter | Sie bekamen nur Wasser und Brot | Sie mussten im Stehen essen | Sie aßen von goldenen Tellern | Benjamin bekam fünfmal so viel wie die anderen. | 1. Mose 43,33–34
+Was tat Josef, als er Benjamin sah? | Er ging hinaus und weinte | Er umarmte ihn sofort | Er fragte ihn nach Rahel | Er ließ ihn festnehmen | Er beherrschte sich und gab sich noch nicht zu erkennen. | 1. Mose 43,29–31
+
+# 1Mo 44
+Was ließ Josef in Benjamins Sack verstecken? | Seinen silbernen Becher | Seinen goldenen Ring | Ein ägyptisches Götterbild | Einen Brief an Jakob | So stellte er die Brüder auf die Probe. | 1. Mose 44,2
+Was bot Juda für Benjamin an? | An seiner Stelle Sklave zu werden | Das ganze Land Kanaan herzugeben | Zwanzig Silberstücke zu bezahlen | Ruben als Geisel dazulassen | Aus dem Verkäufer des Bruders ist einer geworden, der für den Bruder einsteht. | 1. Mose 44,33
+Womit begründet Juda seine Bitte? | Sein Vater würde vor Kummer sterben | Benjamin sei noch nicht erwachsen | Der Becher gehöre in Wahrheit ihnen | Das Gesetz verbiete Sklaverei | Jakobs Seele hängt an diesem Sohn. | 1. Mose 44,30–31
+Die Brüder ließen Benjamin zurück und zogen allein nach Hause. | falsch | Sie zerrissen ihre Kleider und kehrten alle mit ihm in die Stadt zurück. | 1. Mose 44,13
+
+# 1Mo 45
+Wie deutet Josef seinen Weg nach Ägypten? | Gott hat ihn vorausgesandt, um Leben zu retten | Der Pharao hat ihn für viel Geld rufen lassen | Ein blinder Zufall hat ihn dorthin geführt | Er hat sich diesen Weg selbst ausgesucht | Die Schuld der Brüder leugnet er nicht, aber Gott stand darüber. | 1. Mose 45,4–8
+Was fragte Josef gleich, nachdem er sich zu erkennen gab? | Ob sein Vater noch lebe | Ob sie ihn vermisst hätten | Wer den Plan gehabt habe | Wo sein Gewand geblieben sei | Die Brüder konnten vor Schreck nicht antworten. | 1. Mose 45,3
+In welchem Landesteil sollte Jakobs Familie wohnen? | Gosen | Midian | Seir | Kusch | Dort war Platz für die Herden, und sie waren nahe bei Josef. | 1. Mose 45,10
+Wie reagierte Jakob zuerst auf die Nachricht, Josef lebe? | Er glaubte ihnen nicht | Er zog noch am selben Tag los | Er verfluchte seine Söhne | Er schickte Boten zum Pharao | Erst beim Anblick der Wagen lebte sein Geist auf. | 1. Mose 45,26–28
+Was riet Josef den Brüdern für den Heimweg? | Nicht miteinander zu streiten | Nicht bei Nacht zu reisen | Keinem Fremden zu trauen | Nichts davon zu erzählen | Er kannte seine Brüder gut. | 1. Mose 45,24
+
+# Mt 13,1-30
+Was ist im Gleichnis vom Sämann der Same? | Das Wort vom Reich | Die guten Werke | Die Seele des Menschen | Das Geld der Reichen | Entscheidend ist, auf welchen Boden es fällt. | Matthäus 13,19
+Wofür stehen die Dornen? | Für Sorgen und den Betrug des Reichtums | Für die Verfolgung durch die Römer | Für den Teufel, der das Wort wegnimmt | Für falsche Freunde und Nachbarn | Sie ersticken das Wort, sodass es keine Frucht bringt. | Matthäus 13,22
+Was geschieht mit dem Samen auf felsigem Boden? | Er geht schnell auf und verdorrt | Er wird sofort von Vögeln gefressen | Er wird unter Dornen erstickt | Er trägt hundertfache Frucht | Es fehlt die Wurzel. In Bedrängnis fällt so jemand gleich ab. | Matthäus 13,5–6.20–21
+Wofür stehen die Vögel, die den Samen am Weg fressen? | Für den Bösen | Für die Heiden | Für die Engel | Für die Reichen | Er reißt weg, was ins Herz gesät ist, wo das Wort nicht verstanden wird. | Matthäus 13,4.19
+Warum sollen die Knechte das Unkraut noch nicht ausreißen? | Sie könnten den Weizen mit ausreißen | Der Feind könnte noch in der Nähe sein | Das Unkraut wird als Futter gebraucht | Der Boden ist noch zu trocken | Die Trennung geschieht erst bei der Ernte. | Matthäus 13,28–30
+Auf welchen Propheten beruft sich Jesus, als er sagt, dass viele hören und nicht verstehen? | Jesaja | Hesekiel | Amos | Jona | Deshalb redet er in Gleichnissen. | Matthäus 13,13–15; Jesaja 6,9–10
+Von wo aus lehrte Jesus die Menge? | Von einem Boot aus | Von einem Dach aus | Vom Tempel aus | Von einem Baum aus | Das Volk stand am Ufer. | Matthäus 13,2
+
+# 1Mo 46
+Was sagte Gott Jakob in Beerscheba? | „Fürchte dich nicht, nach Ägypten hinabzuziehen“ | „Kehre um, denn Josef lebt nicht mehr“ | „Bleibe in Kanaan, bis der Hunger vorüber ist“ | „Sende deine Söhne ohne dich voraus“ | Isaak hatte Gott die Reise nach Ägypten verboten, Jakob ermutigt er dazu. | 1. Mose 46,3; 26,2
+Wie viele Personen aus dem Haus Jakobs kamen nach Ägypten? | 70 | 12 | 318 | 400 | Aus dieser Familie wird dort ein großes Volk. | 1. Mose 46,27; 2. Mose 1,5
+Was geschah beim Wiedersehen von Jakob und Josef? | Josef fiel ihm um den Hals und weinte lange | Jakob erkannte seinen Sohn zuerst nicht | Josef ließ seinen Vater vor sich knien | Jakob machte ihm schwere Vorwürfe | Jakob sagte, nun könne er gerne sterben. | 1. Mose 46,29–30
+Welchen Beruf sollten die Brüder dem Pharao nennen? | Viehhirten | Händler | Soldaten | Bauern | Hirten waren den Ägyptern ein Gräuel. So konnten sie in Gosen unter sich wohnen. | 1. Mose 46,33–34
+
+# 1Mo 47
+Was tat Jakob, als er vor dem Pharao stand? | Er segnete ihn | Er warnte ihn | Er bat um Gold | Er schwieg | Der Geringere wird vom Höheren gesegnet, sagt der Hebräerbrief. | 1. Mose 47,7.10; Hebräer 7,7
+Wie alt war Jakob bei dieser Begegnung? | 130 Jahre | 100 Jahre | 75 Jahre | 180 Jahre | Er nannte seine Lebenszeit „wenig und böse“. | 1. Mose 47,9
+Womit bezahlten die Ägypter, als ihr Geld aufgebraucht war? | Zuerst mit Vieh, dann mit ihrem Land | Zuerst mit Gold, dann mit Schmuck | Nur mit Arbeit an den Pyramiden | Mit ihren Häusern in den Städten | Danach gaben sie ein Fünftel der Ernte an den Pharao ab. | 1. Mose 47,15–26
+Was ließ Jakob sich von Josef schwören? | Ihn nicht in Ägypten zu begraben | Seine Brüder nie zu bestrafen | Den Pharao nicht zu betrügen | Bald nach Kanaan heimzukehren | Er wollte bei seinen Vätern liegen. | 1. Mose 47,29–31
+
+# 1Mo 48
+Wen nahm Jakob wie eigene Söhne an? | Ephraim und Manasse | Perez und Serach | Gad und Asser | Er und Onan | So bekam Josef einen doppelten Anteil unter den Stämmen. | 1. Mose 48,5.22
+Auf wen legte Jakob seine rechte Hand? | Auf Ephraim, den Jüngeren | Auf Manasse, den Älteren | Auf Josef, ihren Vater | Auf Benjamin, den Jüngsten | Wie schon bei Jakob selbst wird der Jüngere vorgezogen. | 1. Mose 48,14.17–19
+Wie reagierte Josef auf die gekreuzten Hände seines Vaters? | Er wollte sie umlegen | Er freute sich darüber | Er bemerkte es nicht | Er verließ den Raum | Jakob sagte: „Ich weiß es, mein Sohn, ich weiß es.“ | 1. Mose 48,17–19
+Wie nennt Jakob Gott in seinem Segen? | Den Gott, der mein Hirte war | Den Gott, der den Donner schickt | Den Gott, der Ägypten regiert | Den Gott, der alles vergisst | Ausgerechnet der alte Hirte beschreibt Gott als seinen Hirten. | 1. Mose 48,15
+Was sagte Jakob darüber, dass er Josef wiedersah? | Gott ließ ihn sogar Josefs Kinder sehen | Er hatte nie an seinem Leben gezweifelt | Er hatte es längst im Traum gesehen | Die Freude kam für ihn zu spät | Er hatte nicht einmal mehr gehofft, Josefs Gesicht zu sehen. | 1. Mose 48,11
+
+# Mt 13,31-58
+Womit vergleicht Jesus das Himmelreich, das klein beginnt und groß wird? | Mit einem Senfkorn | Mit einer Perle | Mit einem Netz | Mit einem Schatz | In den Zweigen nisten am Ende die Vögel. | Matthäus 13,31–32
+Was bewirkt der Sauerteig im Gleichnis? | Er durchsäuert das ganze Mehl | Er macht das Brot ungenießbar | Er vertreibt die Mäuse | Er lässt den Ofen glühen | Das Reich Gottes wirkt verborgen, aber unaufhaltsam. | Matthäus 13,33
+Wer ist in der Deutung des Unkrautgleichnisses der Feind? | Der Teufel | Der Kaiser | Der Nachbar | Der Pharisäer | Der Acker ist die Welt, die Schnitter sind die Engel. | Matthäus 13,38–39
+Was tut der Mann, der den Schatz im Acker findet? | Er verkauft alles und kauft den Acker | Er gräbt ihn heimlich in der Nacht aus | Er meldet den Fund dem Besitzer | Er teilt ihn mit seinen Nachbarn | Er tut es voller Freude, weil der Schatz alles aufwiegt. | Matthäus 13,44
+Wofür gibt der Kaufmann alles her? | Für eine kostbare Perle | Für einen Weinberg | Für ein großes Schiff | Für ein goldenes Siegel | Auch hier ist das Himmelreich mehr wert als aller Besitz. | Matthäus 13,45–46
+Was geschieht am Ende mit dem Fang im Fischernetz? | Die guten und schlechten Fische werden getrennt | Alle Fische werden wieder freigelassen | Das Netz reißt, und alles geht verloren | Der Fang wird an die Armen verteilt | So wird es bei der Vollendung der Welt sein. | Matthäus 13,47–50
+Wo gilt ein Prophet nichts? | In seiner Vaterstadt | In der Hauptstadt | In der Fremde | In der Wüste | In Nazareth tat Jesus wegen ihres Unglaubens nicht viele Wunder. | Matthäus 13,57–58
+Wie nannten die Leute in Nazareth Jesus? | Den Sohn des Zimmermanns | Den Sohn des Hirten | Den Lehrer aus Judäa | Den Schüler des Johannes | Sie kannten auch seine Brüder, darunter Jakobus und Judas. | Matthäus 13,55
+
+# 1Mo 49
+Wem wird zugesagt, dass das Zepter nicht von ihm weicht? | Juda | Ruben | Josef | Benjamin | Christen sehen darin einen Hinweis auf David und auf Christus. | 1. Mose 49,10; Offenbarung 5,5
+Mit welchem Tier vergleicht Jakob Juda? | Mit einem Löwen | Mit einem Wolf | Mit einer Schlange | Mit einem Esel | Benjamin ist der Wolf, Dan die Schlange und Issachar der Esel. | 1. Mose 49,9.14.17.27
+Warum verlor Ruben seinen Vorrang? | Er hatte das Bett seines Vaters entweiht | Er hatte Josef an Händler verkauft | Er hatte fremden Göttern gedient | Er war in Kanaan geblieben | Jakob nennt ihn unbeständig wie Wasser. | 1. Mose 49,3–4
+Was wird Simeon und Levi angekündigt? | Sie werden in Israel zerstreut | Sie werden über alle herrschen | Sie werden am Meer wohnen | Sie werden reiche Ernten haben | Grund war ihre Gewalttat in Sichem. Aus Levi wird später der Priesterstamm. | 1. Mose 49,5–7
+Womit vergleicht Jakob Josef? | Mit einem fruchtbaren Baum an der Quelle | Mit einer schnellen Hirschkuh im Wald | Mit einem starken Turm in der Stadt | Mit einem Adler hoch über dem Nest | Viele feindeten ihn an, doch der Mächtige Jakobs half ihm. | 1. Mose 49,22–25
+Wo wollte Jakob begraben werden? | In der Höhle Machpela | In Bethel | Bei Rahels Grab | In Gosen | Dort lagen schon Abraham, Sara, Isaak, Rebekka und Lea. | 1. Mose 49,29–31
+
+# 1Mo 50
+Was fürchteten die Brüder nach Jakobs Tod? | Josefs Rache | Den Zorn des Pharao | Eine neue Hungersnot | Die Kanaaniter | Sie baten ihn um Vergebung und boten sich als Sklaven an. | 1. Mose 50,15–18
+Ergänze Josefs Antwort: „Ihr gedachtet es böse mit mir zu machen, aber Gott …“ | „… gedachte es gut zu machen“ | „… hat euch dafür bestraft“ | „… hat es nicht gesehen“ | „… will es euch vergelten“ | Viele sehen darin den Schlüsselsatz der ganzen Josefsgeschichte. | 1. Mose 50,20
+Was geschah mit Jakobs Leichnam, bevor er begraben wurde? | Er wurde einbalsamiert | Er wurde verbrannt | Er wurde geschmückt | Er wurde gewogen | Die Ägypter trauerten siebzig Tage um ihn. | 1. Mose 50,2–3
+Was ließ Josef die Söhne Israels schwören? | Seine Gebeine aus Ägypten mitzunehmen | Dem Pharao für immer treu zu dienen | Nie wieder nach Kanaan zu ziehen | Seinen Söhnen das Land zu geben | Mose erfüllte den Schwur beim Auszug. | 1. Mose 50,25; 2. Mose 13,19
+Wie alt wurde Josef? | 110 Jahre | 147 Jahre | 175 Jahre | 80 Jahre | Mit seinem Tod in Ägypten endet das erste Buch Mose. | 1. Mose 50,26
+Mit welcher Frage weist Josef die Rolle des Richters zurück? | „Bin ich denn an Gottes Stelle?“ | „Bin ich denn euer Hüter?“ | „Wer hat mich zum Herrn gemacht?“ | „Habt ihr mich vergessen?“ | Das Urteil überlässt er Gott und sorgt weiter für seine Brüder. | 1. Mose 50,19–21
+
+# Mt 14,1-21
+Für wen hielt Herodes Jesus? | Für den auferstandenen Johannes | Für den Propheten Elia | Für einen Betrüger aus Galiläa | Für den Engel des Gerichts | Herodes hatte Johannes enthaupten lassen. | Matthäus 14,1–2
+Warum hatte Johannes den Zorn des Herodes erregt? | Er kritisierte die Ehe mit der Frau seines Bruders | Er weigerte sich, dem Kaiser Steuern zu zahlen | Er hatte das Volk zum Aufstand aufgerufen | Er wollte Herodes nicht im Jordan taufen | Die Frau hieß Herodias. | Matthäus 14,3–4
+Wodurch kam es zur Hinrichtung des Johannes? | Herodes versprach einer Tänzerin jeden Wunsch | Johannes versuchte, aus der Haft zu fliehen | Die Pharisäer verlangten sie vor Gericht | Der römische Kaiser gab den Befehl dazu | Die Tochter der Herodias verlangte auf Anraten ihrer Mutter seinen Kopf. | Matthäus 14,6–10
+Was wollten die Jünger am Abend mit der hungrigen Menge tun? | Sie zum Einkaufen wegschicken | Sie in Boote steigen lassen | Sie in Gruppen fischen lassen | Sie zum Fasten auffordern | Jesus antwortete: „Gebt ihr ihnen zu essen!“ | Matthäus 14,15–16
+Wie viel Essen war vorhanden? | Fünf Brote und zwei Fische | Sieben Brote und ein paar Fische | Zwei Brote und fünf Fische | Zwölf Brote und drei Fische | Die sieben Brote gehören zur Speisung der Viertausend. | Matthäus 14,17; 15,34
+Wie viele Körbe blieben übrig? | Zwölf | Sieben | Fünf | Drei | Satt wurden etwa 5000 Männer, dazu Frauen und Kinder. | Matthäus 14,20–21
+
+# 2Mo 1
+Warum unterdrückte der neue Pharao die Israeliten? | Sie waren ihm zu zahlreich geworden | Sie hatten seinen Palast angegriffen | Sie wollten keine Steuern zahlen | Sie verehrten die Götter Ägyptens | Er wusste nichts mehr von Josef. | 2. Mose 1,8–10
+Was geschah, je mehr man sie bedrückte? | Sie vermehrten sich nur noch mehr | Sie verließen heimlich das Land | Sie wurden immer weniger | Sie vergaßen ihre Sprache | Gottes Verheißung an Abraham setzt sich gegen den Pharao durch. | 2. Mose 1,12
+Wie hießen die beiden hebräischen Hebammen? | Schifra und Pua | Mirjam und Zippora | Bilha und Silpa | Lea und Dina | Der Pharao bleibt namenlos, die mutigen Hebammen werden genannt. | 2. Mose 1,15
+Warum gehorchten die Hebammen dem Pharao nicht? | Sie fürchteten Gott | Sie wurden bestochen | Sie verstanden ihn nicht | Sie waren geflohen | Sie ließen die neugeborenen Jungen am Leben. | 2. Mose 1,17
+
+# 2Mo 2
+Worin setzte Moses Mutter ihr Kind am Nil aus? | In einem Kästchen aus Schilfrohr | In einem Boot aus Zedernholz | In einem Krug aus Ton | In einer Decke aus Leinen | Im Hebräischen steht dasselbe Wort wie für Noahs Arche. | 2. Mose 2,3
+Wer fand das Kind? | Die Tochter des Pharao | Die Frau des Pharao | Eine hebräische Magd | Der Priester von Midian | Moses Schwester vermittelte ihr die eigene Mutter als Amme. | 2. Mose 2,5–9
+Warum floh Mose aus Ägypten? | Er hatte einen Ägypter erschlagen | Er hatte den Pharao bestohlen | Er hatte das Volk aufgewiegelt | Er hatte das Wasser vergiftet | Der Ägypter hatte einen Hebräer geschlagen. | 2. Mose 2,11–15
+Wen heiratete Mose in Midian? | Zippora | Mirjam | Schifra | Rebekka | Ihren Sohn nannte er Gerschom, „Gast in der Fremde“. | 2. Mose 2,21–22
+Woran dachte Gott, als er das Stöhnen der Israeliten hörte? | An seinen Bund mit Abraham, Isaak und Jakob | An die Bosheit der Söhne Jakobs in Sichem | An das Versprechen des alten Pharao an Josef | An die Schuld des Mose in Ägypten | Damit beginnt die Wende der Geschichte. | 2. Mose 2,23–25
+
+# 2Mo 3
+Was war das Besondere an dem Dornbusch? | Er brannte und verbrannte nicht | Er blühte mitten im Winter | Er trug Früchte aus Gold | Er wuchs aus einem Felsen | Mose ging hin, um sich das anzusehen, und Gott rief ihn beim Namen. | 2. Mose 3,2–4
+Warum sollte Mose seine Sandalen ausziehen? | Der Boden war heiliges Land | Sie waren mit Blut befleckt | Das Feuer hätte sie verbrannt | Er sollte durch Wasser gehen | Später ergeht an Josua derselbe Befehl. | 2. Mose 3,5; Josua 5,15
+Wie lautet der Name, mit dem Gott sich Mose vorstellt? | „Ich bin, der ich bin“ | „Ich bin der Starke“ | „Ich bin der Verborgene“ | „Ich bin der Erste“ | Darauf geht der Gottesname JHWH zurück, den viele Bibeln mit HERR wiedergeben. | 2. Mose 3,14–15
+Mit welcher Zusage antwortet Gott auf Moses „Wer bin ich?“ | „Ich will mit dir sein“ | „Du bist der Stärkste“ | „Dein Bruder wird es tun“ | „Der Pharao ist schon tot“ | Nicht Moses Fähigkeit zählt, sondern Gottes Gegenwart. | 2. Mose 3,11–12
+Wie beschreibt Gott das Land, in das er Israel führen will? | Ein Land, in dem Milch und Honig fließen | Ein Land, in dem niemand mehr arbeitet | Ein Land, in dem es nie Winter wird | Ein Land, in dem noch niemand wohnt | Dort lebten bereits Kanaaniter, Hetiter und andere Völker. | 2. Mose 3,8
+
+# Mt 14,22-36
+Was tat Jesus, nachdem er die Menge entlassen hatte? | Er stieg allein auf einen Berg und betete | Er fuhr mit den Jüngern über den See | Er schlief im Haus des Petrus | Er ging zurück nach Nazareth | Er hatte die Jünger vorausgeschickt. | Matthäus 14,22–23
+Wofür hielten die Jünger Jesus, als er über den See kam? | Für ein Gespenst | Für einen Engel | Für Johannes | Für einen Fischer | Er sagte: „Seid getrost, ich bin’s; fürchtet euch nicht!“ | Matthäus 14,26–27
+Warum begann Petrus zu sinken? | Er sah auf den starken Wind | Er trug zu schwere Kleider | Er stritt mit den Jüngern | Jesus ging an ihm vorbei | Solange er auf Jesus schaute, trug ihn das Wasser. | Matthäus 14,29–30
+Was rief Petrus, als er sank? | „Herr, rette mich!“ | „Herr, wo bist du?“ | „Werft mir ein Seil zu!“ | „Warum hast du mich gerufen?“ | Jesus streckte sofort die Hand aus und ergriff ihn. | Matthäus 14,30–31
+Was bekannten die Jünger danach im Boot? | „Du bist wahrhaftig Gottes Sohn“ | „Du bist der neue Mose“ | „Du bist der König von Galiläa“ | „Du bist stärker als Elia“ | Beim ersten Sturm hatten sie noch gefragt, wer er sei. | Matthäus 14,33; 8,27
+Was baten die Kranken in Genezareth berühren zu dürfen? | Den Saum seines Gewandes | Das Boot der Jünger | Die Hände des Petrus | Die Steine am Ufer | Alle, die ihn berührten, wurden gesund. | Matthäus 14,34–36
+
+# 2Mo 4
+In was verwandelte sich Moses Stab auf dem Boden? | In eine Schlange | In eine Fackel | In einen Ast mit Blüten | In ein Schwert | Mose lief davor weg, sollte sie aber am Schwanz fassen. | 2. Mose 4,3–4
+Was geschah mit Moses Hand beim zweiten Zeichen? | Sie wurde aussätzig und wieder heil | Sie leuchtete wie die Sonne | Sie wurde zu Stein und zerbrach | Sie blutete und heilte nicht | Die Zeichen sollten das Volk überzeugen, dass Gott ihm erschienen war. | 2. Mose 4,5–7
+Womit wandte sich Mose gegen seine Berufung? | Er könne nicht gut reden | Er sei noch zu jung | Er habe keine Waffen | Er sei zu krank | Gott fragt zurück, wer dem Menschen den Mund geschaffen hat. | 2. Mose 4,10–11
+Wer sollte für Mose sprechen? | Aaron | Josua | Jitro | Hur | Aaron war sein Bruder und kam ihm schon entgegen. | 2. Mose 4,14–16
+Wie nennt Gott das Volk Israel vor dem Pharao? | Seinen erstgeborenen Sohn | Seinen treuen Knecht | Seine verlorene Herde | Seinen starken Arm | Daran knüpft später die letzte Plage an. | 2. Mose 4,22–23
+
+# 2Mo 5
+Wie antwortete der Pharao auf die Forderung, Israel ziehen zu lassen? | „Wer ist der HERR, dass ich ihm gehorchen müsste?“ | „Zieht hin, aber lasst eure Kinder hier zurück!“ | „Gebt mir drei Tage, dann will ich entscheiden.“ | „Betet für mich, dann lasse ich euch ziehen.“ | Die folgenden Kapitel beantworten ihm diese Frage. | 2. Mose 5,1–2
+Womit machte der Pharao die Arbeit noch schwerer? | Die Israeliten mussten das Stroh selbst sammeln | Die Israeliten durften nur noch nachts arbeiten | Die Israeliten mussten die Ziegel aus Stein hauen | Die Israeliten bekamen kein Wasser mehr | Die geforderte Zahl der Ziegel blieb gleich. | 2. Mose 5,7–8
+Wem gaben die israelitischen Aufseher die Schuld an der neuen Last? | Mose und Aaron | Sich selbst | Den Ägyptern | Dem alten Pharao | Mose klagte daraufhin: „Herr, warum tust du so übel an diesem Volk?“ | 2. Mose 5,20–22
+Was sollte Israel nach Moses Worten in der Wüste tun? | Dem HERRN ein Fest feiern | Nach Gold und Silber suchen | Ein eigenes Heer aufstellen | Die Gebeine Josefs begraben | Zunächst ging es um eine Reise von drei Tagen. | 2. Mose 5,1.3
+
+# 2Mo 6
+Was verspricht Gott den Israeliten? | „Ich will euch annehmen als mein Volk“ | „Ich will euch Ägypten als Erbe geben“ | „Ich will euch zu Königen salben“ | „Ich will den Pharao zum Freund machen“ | Dazu gehört: „Ich will euer Gott sein.“ | 2. Mose 6,7
+Warum hörten die Israeliten nicht auf Mose? | Sie waren mutlos durch die harte Arbeit | Sie hatten schon einen anderen Anführer | Sie verstanden seine Sprache nicht | Sie waren mit ihrem Leben zufrieden | Not kann so groß sein, dass selbst eine gute Nachricht nicht mehr ankommt. | 2. Mose 6,9
+Aus welchem Stamm kamen Mose und Aaron? | Levi | Juda | Ruben | Josef | Ihre Eltern hießen Amram und Jochebed. | 2. Mose 6,16–20
+Unter welchem Namen war Gott Abraham, Isaak und Jakob erschienen? | Gott, der Allmächtige | Gott der Heerscharen | Der Heilige Israels | Der Gott Ägyptens | Hebräisch El Schaddai. Nun offenbart er sich mit dem Namen HERR. | 2. Mose 6,3
+Mit welchem Bild beschreibt Gott seine Rettung? | Mit ausgestrecktem Arm | Mit gezücktem Schwert | Mit leisem Flüstern | Mit verhülltem Gesicht | Dieses Bild kehrt im Alten Testament oft wieder. | 2. Mose 6,6; 5. Mose 26,8
+
+# Mt 15,1-20
+Was warfen die Pharisäer den Jüngern vor? | Sie wuschen sich vor dem Essen nicht die Hände | Sie heilten Menschen am Sabbat in der Synagoge | Sie aßen mit Zöllnern an einem Tisch | Sie bezahlten die Tempelsteuer nicht | Es ging um eine Überlieferung der Ältesten, nicht um ein Gebot für alle. | Matthäus 15,1–2
+Welches Gebot hebelten die Gegner nach Jesus durch ihre Tradition aus? | Vater und Mutter zu ehren | Den Sabbat zu heiligen | Nicht zu stehlen | Keine Bilder zu machen | Wer sein Geld als Opfergabe erklärte, entzog es den eigenen Eltern. | Matthäus 15,3–6
+Ergänze das Jesaja-Zitat: „Dieses Volk ehrt mich mit den Lippen, aber …“ | „… ihr Herz ist fern von mir“ | „… ihre Hände sind voll Blut“ | „… ihre Opfer sind zu klein“ | „… ihre Kinder kennen mich nicht“ | Äußerliche Frömmigkeit kann das Herz nicht ersetzen. | Matthäus 15,8; Jesaja 29,13
+Was macht den Menschen nach Jesus unrein? | Was aus dem Mund herauskommt | Was in den Mund hineingeht | Was die Hände berühren | Was die Ohren hören | Denn das kommt aus dem Herzen. | Matthäus 15,11.18–20
+Wie bezeichnet Jesus die verärgerten Pharisäer? | Als blinde Blindenführer | Als reißende Wölfe | Als stumme Hunde | Als faule Knechte | Führt ein Blinder den anderen, fallen beide in die Grube. | Matthäus 15,14
+Welcher Jünger bat um eine Erklärung? | Petrus | Johannes | Thomas | Andreas | Jesus fragt, ob auch sie noch ohne Verständnis seien. | Matthäus 15,15–16
+Was kommt nach Jesus aus dem Herzen? | Böse Gedanken, Mord und Ehebruch | Müdigkeit, Hunger und Durst | Alle Krankheiten des Körpers | Nur gute Vorsätze und Wünsche | Darum braucht der Mensch zuerst ein neues Herz, nicht saubere Hände. | Matthäus 15,19
+
+# 2Mo 7
+Wie alt war Mose, als er mit dem Pharao redete? | 80 Jahre | 40 Jahre | 120 Jahre | 30 Jahre | Aaron war drei Jahre älter. | 2. Mose 7,7
+Was geschah mit den Stäben der ägyptischen Zauberer? | Aarons Stab verschlang sie | Sie verbrannten zu Asche | Sie wurden wieder zu Holz | Sie fielen in den Nil | Trotzdem blieb das Herz des Pharao hart. | 2. Mose 7,11–13
+Was war die erste Plage? | Wasser wurde zu Blut | Frösche im ganzen Land | Hagel und Feuer | Finsternis | Die Fische im Nil starben, und das Wasser stank. | 2. Mose 7,17–21
+Wie lange war der Nil nach dem Schlag verdorben, bevor der HERR weiter handelte? | Sieben Tage | Drei Tage | Vierzig Tage | Einen Tag | Die Ägypter gruben rings um den Nil nach Trinkwasser. | 2. Mose 7,24–25
+Was sollten die Ägypter durch die Plagen erkennen? | „Dass ich der HERR bin“ | „Dass Mose ein Gott ist“ | „Dass der Nil heilig ist“ | „Dass Israel stark ist“ | Das ist die Antwort auf die Frage des Pharao: „Wer ist der HERR?“ | 2. Mose 7,5; 5,2
+Die Zauberer Ägyptens konnten die erste Plage nachahmen. | wahr | Deshalb ließ sich der Pharao nicht beeindrucken. | 2. Mose 7,22
+
+# 2Mo 8
+Bringe die Plagen aus diesem Abschnitt in die richtige Reihenfolge. | Blut > Frösche > Mücken > Stechfliegen | Je nach Übersetzung heißen die letzten beiden Plagen etwas anders. | 2. Mose 7–8
+Bei welcher Plage scheiterten die Zauberer erstmals? | Bei den Mücken | Beim Blut | Bei den Fröschen | Beim Hagel | Sie sagten zum Pharao: „Das ist Gottes Finger.“ | 2. Mose 8,14–15
+Was tat der Pharao, sobald die Frösche fort waren? | Er verhärtete sein Herz | Er ließ Israel ziehen | Er opferte dem HERRN | Er trat zurück | Solange die Not drückte, hatte er Mose um Fürbitte gebeten. | 2. Mose 8,4–11
+Welches Gebiet blieb von den Stechfliegen verschont? | Gosen, wo Israel wohnte | Der Palast des Pharao | Das Ufer des Nils | Die Stadt der Priester | Gott machte einen Unterschied zwischen seinem Volk und den Ägyptern. | 2. Mose 8,18–19
+Welchen Kompromiss bot der Pharao an? | Im Land zu opfern | Nur nachts zu reisen | Nur die Alten gehen zu lassen | Aaron dazubehalten | Mose lehnte ab, weil das Opfer den Ägyptern ein Gräuel wäre. | 2. Mose 8,21–23
+Wen bat der Pharao um Fürbitte, damit die Plagen aufhören? | Mose | Seine Zauberer | Die Priester des Nils | Die Ältesten Israels | Mose betete, und der HERR tat, worum er bat. | 2. Mose 8,4.8–9
+Womit begann die Mückenplage? | Aaron schlug mit dem Stab in den Staub | Mose streute Asche in den Himmel | Aaron goss Wasser auf die Erde | Mose hob beide Hände zum Gebet | Der Staub der Erde wurde zu Mücken. | 2. Mose 8,12–13
+
+# Mt 15,21-39
+Woher stammte die Frau, die für ihre Tochter bat? | Aus dem Gebiet von Tyrus und Sidon | Aus der Stadt Nazareth | Aus dem Bergland von Judäa | Aus der Gegend von Damaskus | Matthäus nennt sie eine Kanaanäerin. Trotzdem ruft sie Jesus als „Sohn Davids“ an. | Matthäus 15,21–22
+Was antwortete die Frau, als Jesus vom Brot der Kinder sprach? | Auch die Hunde fressen von den Brosamen | Auch die Heiden haben eigenes Brot genug | Auch ihre Tochter sei ein Kind Abrahams | Auch die Kinder müssten lernen zu teilen | Sie nimmt das Bild auf und vertraut, dass schon ein Krümel reicht. | Matthäus 15,26–27
+Was lobte Jesus an der Frau? | Ihren großen Glauben | Ihre kluge Rede | Ihre schöne Gabe | Ihre Geduld | Auch beim Hauptmann bestaunte er den Glauben eines Heiden. | Matthäus 15,28; 8,10
+Wie viele Männer wurden bei der zweiten Speisung satt? | Viertausend | Fünftausend | Dreitausend | Siebentausend | Frauen und Kinder kamen noch dazu. | Matthäus 15,38
+Wie viele Körbe blieben diesmal übrig? | Sieben | Zwölf | Fünf | Vier | Es gab sieben Brote und ein paar kleine Fische. | Matthäus 15,34.37
+Warum wollte Jesus die Menge nicht hungrig entlassen? | Sie könnten unterwegs zusammenbrechen | Sie könnten sich bei Herodes beschweren | Sie könnten den Jüngern böse sein | Sie könnten den Sabbat verpassen | Sie waren schon drei Tage bei ihm, und er hatte Mitleid. | Matthäus 15,32
+
+# 2Mo 9
+Was traf die Ägypter bei der fünften Plage? | Eine Seuche unter dem Vieh | Ein Sturm auf dem Nil | Eine Dürre auf den Feldern | Ein Brand in den Städten | Vom Vieh Israels starb kein einziges Stück. | 2. Mose 9,3–6
+Was warf Mose zum Himmel, sodass Geschwüre entstanden? | Ofenruß | Nilwasser | Mehl | Sand | Auch die Zauberer konnten wegen der Geschwüre nicht mehr vor Mose treten. | 2. Mose 9,8–11
+Was konnten die Ägypter tun, um dem Hagel zu entgehen? | Menschen und Vieh in Häuser bringen | Auf die Berge im Süden steigen | Den Göttern des Nils opfern | Die Türpfosten mit Blut bestreichen | Wer das Wort des HERRN ernst nahm, rettete sein Vieh. | 2. Mose 9,19–21
+Was gab der Pharao nach dem Hagel zum ersten Mal zu? | „Ich habe gesündigt“ | „Ich habe Angst“ | „Ich bin kein König“ | „Ich glaube an Mose“ | Doch als der Hagel aufhörte, sündigte er weiter. | 2. Mose 9,27.34
+Warum hat Gott den Pharao nach eigenen Worten bestehen lassen? | Damit Gottes Name auf der ganzen Erde bekannt wird | Damit Israel noch länger in Ägypten wohnen kann | Damit die Ägypter genug Zeit zur Ernte haben | Damit Mose das Herrschen von ihm lernt | Paulus greift diesen Satz im Römerbrief auf. | 2. Mose 9,16; Römer 9,17
+
+# 2Mo 10
+Was fraß alles auf, was der Hagel übrig gelassen hatte? | Heuschrecken | Frösche | Mäuse | Raupen | Ein Ostwind brachte sie, ein Westwind trug sie ins Schilfmeer. | 2. Mose 10,12–19
+Wie lange dauerte die Finsternis? | Drei Tage | Einen Tag | Sieben Tage | Vierzig Tage | Wo die Israeliten wohnten, war es hell. | 2. Mose 10,22–23
+Wem sollen die Israeliten von Gottes Zeichen erzählen? | Ihren Kindern und Enkeln | Den Königen Kanaans | Den Priestern Ägyptens | Niemandem außerhalb | Glaube soll von Generation zu Generation weitergegeben werden. | 2. Mose 10,2
+Was sollte Israel nach der Finsternis in Ägypten zurücklassen? | Schafe und Rinder | Frauen und Kinder | Gold und Silber | Waffen und Wagen | Mose antwortete: „Nicht eine Klaue darf zurückbleiben.“ | 2. Mose 10,24–26
+
+# 2Mo 11
+Welche Plage kündigt Mose als letzte an? | Den Tod aller Erstgeburt | Ein großes Erdbeben | Den Untergang des Nils | Eine lange Hungersnot | Das betrifft alle, vom Pharao bis zur Magd. | 2. Mose 11,4–5
+Was sollten sich die Israeliten von ihren Nachbarn erbitten? | Gegenstände aus Silber und Gold | Brot und Wasser für die Reise | Pferde und starke Wagen | Karten der Wüstenwege | So ging das Volk nicht mit leeren Händen. Das hatte Gott schon Abraham zugesagt. | 2. Mose 11,2; 1. Mose 15,14
+Zu welcher Zeit wollte der HERR durch Ägypten gehen? | Um Mitternacht | Bei Sonnenaufgang | Am Mittag | Am frühen Abend | Später heißt diese Nacht eine „Nacht des Wachens“. | 2. Mose 11,4; 12,42
+Was sollte bei den Israeliten in jener Nacht nicht einmal geschehen? | Dass ein Hund sie anknurrt | Dass ein Kind aufwacht | Dass ein Licht erlischt | Dass ein Regen fällt | So deutlich unterscheidet der HERR zwischen Ägypten und Israel. | 2. Mose 11,7
+Wie ging Mose vom Pharao weg? | Glühend vor Zorn | Unter bitteren Tränen | Mit frohem Gesang | In Ketten gelegt | Der Pharao hörte auch diesmal nicht. | 2. Mose 11,8–9
+
+# Mt 16
+Wovor warnt Jesus mit dem Bild vom Sauerteig? | Vor der Lehre der Pharisäer und Sadduzäer | Vor schlechtem Brot auf der Reise | Vor den Steuern des Herodes | Vor dem Streit um den besten Platz | Die Jünger dachten zuerst, es gehe um vergessenes Brot. | Matthäus 16,6–12
+Wie antwortet Petrus auf die Frage, für wen sie Jesus halten? | „Du bist der Christus, der Sohn des lebendigen Gottes“ | „Du bist Johannes der Täufer, der wieder lebendig ist“ | „Du bist der größte Prophet, den Israel je gehabt hat“ | „Du bist der Lehrer, auf den alle Pharisäer warten“ | Das hatte ihm nach Jesu Worten der Vater im Himmel offenbart. | Matthäus 16,15–17
+Wo sprach Petrus dieses Bekenntnis? | In der Gegend von Cäsarea Philippi | Im Vorhof des Tempels | Auf dem See Genezareth | Im Haus des Matthäus | Die Stadt lag weit im Norden. | Matthäus 16,13
+Was wird Petrus anvertraut? | Die Schlüssel des Himmelreichs | Die Kasse der Jünger | Das Schwert des Geistes | Die Aufsicht über den Tempel | Jesus will seine Gemeinde bauen, und die Pforten des Todes werden sie nicht überwältigen. | Matthäus 16,18–19
+Warum nannte Jesus Petrus kurz darauf „Satan“? | Er wollte Jesus vom Leidensweg abhalten | Er hatte Jesus vor anderen verleugnet | Er verlangte den ersten Platz im Reich | Er hatte das Geld der Jünger behalten | Ein Messias, der leidet, passte nicht in seine Vorstellung. | Matthäus 16,21–23
+Was gehört nach Jesus zur Nachfolge? | Sich verleugnen und sein Kreuz aufnehmen | Alle Schriften auswendig lernen | Die eigene Familie nach Jerusalem bringen | Jeden Tag bis zum Abend fasten | Wer sein Leben retten will, wird es verlieren. | Matthäus 16,24–25
+Ergänze: „Was hülfe es dem Menschen, wenn er die ganze Welt gewönne und nähme doch …“ | „… Schaden an seiner Seele“ | „… kein Brot mit auf den Weg“ | „… seine Freunde nicht mit“ | „… Gottes Namen in den Mund“ | Kein Gewinn wiegt das Leben vor Gott auf. | Matthäus 16,26
+
+# 2Mo 12
+Was sollte mit dem Blut des Passalamms geschehen? | Es sollte an die Türpfosten gestrichen werden | Es sollte ins Wasser des Nils gegossen werden | Es sollte auf die Kinder gesprengt werden | Es sollte in Krügen aufbewahrt werden | „Sehe ich das Blut, gehe ich an euch vorüber.“ | 2. Mose 12,7.13
+Wie musste das Lamm beschaffen sein? | Ohne Fehler, männlich, einjährig | Schwarz, weiblich, neugeboren | Gefleckt, stark, dreijährig | Klein, blind, ausgemustert | Paulus nennt Christus „unser Passalamm“. | 2. Mose 12,5; 1. Korinther 5,7
+Was wurde zum Lamm gegessen? | Ungesäuertes Brot und bittere Kräuter | Feigenkuchen und süßer Wein | Fisch und Gurken aus dem Nil | Manna und Wachteln | Das Brot blieb ungesäuert, weil es schnell gehen musste. | 2. Mose 12,8.39
+Wie sollten die Israeliten das Passa essen? | Reisefertig, mit Stab in der Hand | Liegend, mit Kissen im Rücken | Schweigend, mit verhülltem Kopf | Im Freien, unter dem Sternenhimmel | Sie sollten es in Eile essen, bereit zum Aufbruch. | 2. Mose 12,11
+Wie lange hatten die Israeliten in Ägypten gewohnt? | 430 Jahre | 40 Jahre | 215 Jahre | 70 Jahre | Auf den Tag genau zogen sie aus. | 2. Mose 12,40–41
+Was durfte am Passalamm nicht zerbrochen werden? | Kein Knochen | Kein Horn | Kein Huf | Kein Zahn | Johannes erinnert daran beim Tod Jesu am Kreuz. | 2. Mose 12,46; Johannes 19,36
+Was tat der Pharao in der Nacht nach dem Tod der Erstgeburt? | Er forderte Israel auf, sofort zu gehen | Er ließ Mose und Aaron verhaften | Er opferte zum ersten Mal dem HERRN | Er floh mit seinem Hof nach Süden | Er bat sogar darum, ihn zu segnen. | 2. Mose 12,31–32
+
+# 2Mo 13
+Wer sollte Gott geheiligt werden? | Alle Erstgeborenen | Alle Ältesten | Alle Frauen | Alle Fremden | Die Erstgeborenen der Menschen wurden ausgelöst. | 2. Mose 13,2.13
+Warum führte Gott das Volk nicht auf dem kürzesten Weg? | Es hätte beim Anblick von Krieg umkehren können | Der Weg war vom Hochwasser des Nils zerstört | Mose kannte nur den Weg durch das Gebirge | Dort gab es kein Wasser für die Herden | Der kürzere Weg ging durch das Land der Philister. | 2. Mose 13,17–18
+Wodurch zeigte der HERR dem Volk den Weg? | Durch eine Wolken- und eine Feuersäule | Durch einen Stern im Osten | Durch zwei Engel mit Posaunen | Durch eine Taube und einen Raben | So konnten sie bei Tag und bei Nacht wandern. | 2. Mose 13,21–22
+Was nahm Mose aus Ägypten mit? | Die Gebeine Josefs | Den Becher Josefs | Den Thron des Pharao | Die Tafeln des Gesetzes | Josef hatte es sich vor seinem Tod schwören lassen. | 2. Mose 13,19; 1. Mose 50,25
+Woran soll das Fest der ungesäuerten Brote erinnern? | An die Befreiung aus Ägypten | An die Ankunft in Kanaan | An die Schöpfung der Welt | An die Geburt des Mose | Die Väter sollen es ihren Söhnen an diesem Tag erklären. | 2. Mose 13,7–8
+Wie lange sollte ungesäuertes Brot gegessen werden? | Sieben Tage | Drei Tage | Vierzig Tage | Einen Monat | Am siebten Tag war ein Fest für den HERRN. | 2. Mose 13,6
+
+# Mt 17
+Wer erschien bei der Verklärung neben Jesus? | Mose und Elia | David und Salomo | Abraham und Isaak | Jesaja und Jeremia | Sie stehen für Gesetz und Propheten. | Matthäus 17,3
+Welche drei Jünger waren dabei? | Petrus, Jakobus und Johannes | Petrus, Andreas und Philippus | Matthäus, Thomas und Judas | Johannes, Andreas und Simon | Dieselben drei nimmt er später in Gethsemane mit. | Matthäus 17,1; 26,37
+Was wollte Petrus auf dem Berg bauen? | Drei Hütten | Einen Altar | Einen Turm | Drei Boote | Noch während er redete, überschattete sie eine helle Wolke. | Matthäus 17,4–5
+Was fügte die Stimme aus der Wolke zu „Dies ist mein geliebter Sohn“ hinzu? | „Auf ihn sollt ihr hören!“ | „Fürchtet euch vor ihm!“ | „Er ist der neue Elia!“ | „Bringt ihm eure Gaben!“ | Der erste Teil war schon bei der Taufe zu hören. | Matthäus 17,5; 3,17
+Warum konnten die Jünger den kranken Jungen nicht heilen? | Wegen ihres kleinen Glaubens | Wegen des großen Andrangs | Wegen der späten Stunde | Wegen der Schuld des Vaters | Ein Glaube wie ein Senfkorn könnte Berge versetzen. | Matthäus 17,16–20
+Wo fand Petrus das Geld für die Tempelsteuer? | Im Maul eines Fisches | Am Rand des Brunnens | Im Beutel des Judas | Auf dem Weg nach Kapernaum | Jesus wollte niemandem Anstoß geben, obwohl er als Sohn frei war. | Matthäus 17,24–27
+Wen verstanden die Jünger unter dem Elia, der schon gekommen ist? | Johannes den Täufer | Mose | Jesus selbst | Petrus | Wie er, so wird auch der Menschensohn leiden müssen. | Matthäus 17,12–13
+
+# 2Mo 14
+Was bereute der Pharao nach dem Auszug? | Dass er seine Arbeiter verloren hatte | Dass er Mose nicht gefolgt war | Dass er die Plagen erlebt hatte | Dass er sein Gold verschenkt hatte | Er jagte ihnen mit sechshundert ausgesuchten Wagen nach. | 2. Mose 14,5–7
+Was sagten die Israeliten angesichts der Ägypter zu Mose? | Lieber wären sie in Ägypten Sklaven geblieben | Lieber wollten sie sofort zurückschlagen | Lieber sollte Aaron sie weiterführen | Lieber würden sie durch das Meer schwimmen | Diese Klage kehrt auf der Wanderung immer wieder. | 2. Mose 14,11–12
+Ergänze Moses Antwort: „Der HERR wird für euch streiten, und ihr werdet …“ | „… stille sein“ | „… davonlaufen“ | „… mitkämpfen“ | „… viel Beute machen“ | Israel trägt zu dieser Rettung nichts bei. | 2. Mose 14,14
+Wodurch ließ der HERR das Meer zurückweichen? | Durch einen starken Ostwind | Durch ein großes Erdbeben | Durch ein Wort Aarons | Durch eine lange Dürre | Er wehte die ganze Nacht, als Mose seine Hand ausstreckte. | 2. Mose 14,21
+Was tat die Wolkensäule in dieser Nacht? | Sie stellte sich zwischen beide Heere | Sie zog den Israeliten weit voraus | Sie ließ Hagel auf alle fallen | Sie verschwand bis zum Morgen | So kamen die Ägypter nicht an Israel heran. | 2. Mose 14,19–20
+Wie veränderte die Rettung das Volk? | Es glaubte dem HERRN und Mose | Es verlangte einen König | Es wollte am Meer bleiben | Es kehrte um nach Ägypten | Paulus vergleicht den Durchzug mit der Taufe. | 2. Mose 14,31; 1. Korinther 10,1–2
+
+# 2Mo 15
+Was taten Mose und die Israeliten nach der Rettung zuerst? | Sie sangen dem HERRN ein Lied | Sie bauten am Ufer eine Stadt | Sie verteilten die Kriegsbeute | Sie ruhten sieben Tage lang | In der Offenbarung wird das „Lied des Mose“ wieder gesungen. | 2. Mose 15,1; Offenbarung 15,3
+Wer führte die Frauen mit Pauke und Tanz an? | Mirjam | Zippora | Debora | Jochebed | Sie wird hier Prophetin genannt. | 2. Mose 15,20–21
+Warum konnte das Volk in Mara nicht trinken? | Das Wasser war bitter | Der Brunnen war leer | Fremde bewachten ihn | Das Wasser war blutig | Mara bedeutet „bitter“. | 2. Mose 15,23
+Wie wurde das Wasser genießbar? | Mose warf ein Holz hinein | Mose schlug auf einen Felsen | Aaron streute Salz hinein | Mirjam betete die ganze Nacht | Das Schlagen auf den Felsen folgt erst in Kapitel 17. | 2. Mose 15,25; 17,6
+Wie nennt Gott sich in Mara? | „Ich bin der HERR, dein Arzt“ | „Ich bin der HERR, dein Hirte“ | „Ich bin der HERR, dein Richter“ | „Ich bin der HERR, dein Schild“ | Er verbindet das mit dem Aufruf, auf seine Stimme zu hören. | 2. Mose 15,26
+Was fand Israel in Elim? | Zwölf Quellen und siebzig Palmen | Sieben Brunnen und einen Altar | Ein verlassenes Lager der Ägypter | Manna für vierzig Tage | Nach der Bitterkeit folgt ein Ort der Erholung. | 2. Mose 15,27
+Ergänze den Anfang des Liedes: „Ross und Reiter hat er …“ | „… ins Meer gestürzt“ | „… in die Flucht geschlagen“ | „… uns geschenkt“ | „… in der Wüste verwirrt“ | Auch Mirjam nimmt diese Zeile auf. | 2. Mose 15,1.21
+
+# Mt 18,1-20
+Wen stellte Jesus in die Mitte, um Größe im Himmelreich zu erklären? | Ein Kind | Einen Bettler | Petrus | Einen Hirten | Groß ist, wer sich selbst erniedrigt wie dieses Kind. | Matthäus 18,1–4
+Was wäre für den besser, der einen der Kleinen zu Fall bringt? | Mit einem Mühlstein versenkt zu werden | Ein Jahr lang im Gefängnis zu sitzen | Sein ganzes Vermögen zu verlieren | Aus dem Land verbannt zu werden | So ernst nimmt Jesus die Verantwortung für Schwächere. | Matthäus 18,6
+Was tut der Mann, dem eines von hundert Schafen fehlt? | Er lässt die neunundneunzig zurück und sucht es | Er kauft auf dem Markt ein neues dazu | Er wartet am Tor, bis es zurückkommt | Er schickt seine Hunde in die Berge | Der Vater will nicht, dass eines der Kleinen verloren geht. | Matthäus 18,12–14
+Ordne die Schritte, wenn ein Bruder sündigt. | Unter vier Augen reden > Ein oder zwei Zeugen mitnehmen > Es der Gemeinde sagen | Ziel ist, den Bruder zu gewinnen, nicht ihn bloßzustellen. | Matthäus 18,15–17
+Was gilt, wo zwei oder drei in Jesu Namen versammelt sind? | Er ist mitten unter ihnen | Sie brauchen keine Gebete | Sie dürfen Richter sein | Sie bilden eine Synagoge | Der Gedanke „Gott mit uns“ zieht sich durch das ganze Evangelium. | Matthäus 18,20; 1,23
+
+# 2Mo 16
+Was fragten die Israeliten, als sie das Brot vom Himmel sahen? | „Was ist das?“ | „Wer hat es verloren?“ | „Wie lange hält es?“ | „Darf man das essen?“ | Davon kommt der Name Manna. | 2. Mose 16,15.31
+Was geschah mit Manna, das man bis zum Morgen aufhob? | Es wurde faul und voller Würmer | Es wurde hart wie Stein | Es vermehrte sich über Nacht | Es löste sich in Luft auf | Israel sollte Tag für Tag auf Gott vertrauen. | 2. Mose 16,19–20
+Was war am sechsten Tag anders? | Es gab doppelt so viel | Es gab gar nichts | Es schmeckte bitter | Es fiel erst abends | So konnte das Volk am Sabbat ruhen. | 2. Mose 16,22–26
+Welches Tier schickte Gott am Abend als Fleisch? | Wachteln | Tauben | Ziegen | Fische | Das Volk hatte sich nach den Fleischtöpfen Ägyptens gesehnt. | 2. Mose 16,3.13
+Wie lange aß Israel Manna? | Vierzig Jahre | Vierzig Tage | Sieben Jahre | Zwölf Monate | Jesus nennt sich selbst das wahre Brot vom Himmel. | 2. Mose 16,35; Johannes 6,32–35
+
+# 2Mo 17
+Woraus kam in Refidim das Wasser? | Aus einem Felsen | Aus einer Wolke | Aus einem Baum | Aus dem Sand | Mose schlug mit dem Stab darauf. Paulus deutet den Felsen auf Christus. | 2. Mose 17,6; 1. Korinther 10,4
+Was bedeuten die Ortsnamen Massa und Meriba? | Versuchung und Streit | Wasser und Brot | Sieg und Frieden | Anfang und Ende | Das Volk fragte: „Ist der HERR unter uns oder nicht?“ | 2. Mose 17,7
+Wann war Israel im Kampf gegen Amalek überlegen? | Solange Mose die Hände erhoben hielt | Solange die Sonne am Himmel stand | Solange Aaron die Posaune blies | Solange das Volk laut sang | Aaron und Hur stützten ihm die müden Arme. | 2. Mose 17,11–12
+Wer führte die Männer Israels in diesen Kampf? | Josua | Kaleb | Aaron | Hur | Er wird hier zum ersten Mal erwähnt. | 2. Mose 17,9–10
+Wie nannte Mose den Altar nach dem Sieg? | „Der HERR ist mein Feldzeichen“ | „Der HERR hat Wasser gegeben“ | „Der HERR wohnt auf dem Berg“ | „Der HERR sieht“ | „Der HERR sieht“ hieß der Ort von Isaaks Opferung. | 2. Mose 17,15; 1. Mose 22,14
+
+# 2Mo 18
+Wer besuchte Mose in der Wüste? | Sein Schwiegervater Jitro | Sein Bruder Aaron | Ein Bote des Pharao | Der König von Edom | Er brachte Zippora und die beiden Söhne mit. | 2. Mose 18,1–5
+Was hielt Jitro für nicht gut? | Dass Mose allein von früh bis spät richtete | Dass Mose seine Familie mitgenommen hatte | Dass das Volk in Zelten wohnen musste | Dass Mose zu wenig betete und opferte | Er sah voraus, dass Mose und das Volk sich dabei erschöpfen. | 2. Mose 18,13–18
+Welche Lösung schlug Jitro vor? | Zuverlässige Männer als Richter einsetzen | Alle Streitfälle durch das Los entscheiden | Das Volk in zwei Lager aufteilen | Einen König für Israel wählen | Nur die schweren Fälle sollten noch vor Mose kommen. | 2. Mose 18,21–22
+Welche Eigenschaften sollten diese Männer haben? | Gottesfürchtig, wahrhaftig, unbestechlich | Reich, angesehen, kampferprobt | Alt, redegewandt, kinderreich | Jung, stark, unverheiratet | Charakter zählt hier mehr als Herkunft. | 2. Mose 18,21
+Was erkannte Jitro durch den Bericht von der Rettung? | Der HERR ist größer als alle Götter | Ägypten ist für immer besiegt | Mose ist ein großer Feldherr | Midian muss sich verteidigen | Er brachte Gott ein Opfer dar. | 2. Mose 18,8–12
+
+# Mt 18,21-35
+Wie oft wollte Petrus seinem Bruder vergeben? | Bis zu siebenmal | Bis zu dreimal | Genau einmal | Ohne Grenze | Er hielt das wohl schon für großzügig. | Matthäus 18,21
+Was wollte Jesus mit seiner Zahl („siebzigmal siebenmal“) sagen? | Vergebung soll nicht gezählt werden | Nach 490 Mal ist endgültig Schluss | Vergeben darf nur der Hohepriester | Siebzig Tage muss man warten | Lamech hatte sich dagegen siebenundsiebzigfach rächen wollen. | Matthäus 18,22; 1. Mose 4,24
+Wie viel schuldete der Knecht dem König? | Zehntausend Talente | Hundert Denare | Dreißig Silberstücke | Tausend Schekel | Eine unvorstellbare Summe, die niemand zurückzahlen konnte. | Matthäus 18,24
+Was tat der König, als der Knecht um Geduld bat? | Er erließ ihm die ganze Schuld | Er gab ihm ein Jahr Aufschub | Er halbierte die Summe | Er warf ihn ins Gefängnis | Der Knecht bekam weit mehr, als er erbeten hatte. | Matthäus 18,26–27
+Wie behandelte der Knecht danach seinen Mitknecht? | Er ließ ihn wegen hundert Denaren einsperren | Er erließ ihm ebenfalls die ganze Schuld | Er bat den König um Hilfe für ihn | Er lieh ihm noch einmal Geld | Verglichen mit der eigenen Schuld war das winzig. | Matthäus 18,28–30
+Was ist die Lehre des Gleichnisses? | Wem vergeben ist, der soll von Herzen vergeben | Wer Schulden macht, wird immer bestraft | Wer reich ist, soll kein Geld verleihen | Wer bittet, bekommt immer recht | Jesus hatte das schon nach dem Vaterunser betont. | Matthäus 18,35; 6,14–15
+
+# 2Mo 19
+An welchem Berg lagerte Israel? | Am Sinai | Am Karmel | Am Nebo | Am Hermon | Es war im dritten Monat nach dem Auszug. | 2. Mose 19,1–2
+Womit vergleicht Gott seine Führung aus Ägypten? | Er trug sie auf Adlersflügeln | Er zog sie wie ein starkes Pferd | Er schob sie wie ein Schiff im Wind | Er weckte sie wie eine Posaune | Erst kommt die Rettung, dann das Gesetz. | 2. Mose 19,4
+Was soll Israel für Gott sein? | Ein Königreich von Priestern | Ein Heer von Kriegern | Ein Volk von Händlern | Ein Haus von Gelehrten | Petrus überträgt das auf die christliche Gemeinde. | 2. Mose 19,5–6; 1. Petrus 2,9
+Was durfte das Volk nicht tun? | Den Berg berühren | Wasser trinken | Laut sprechen | Feuer machen | Wer den Berg berührte, sollte sterben. So deutlich wird Gottes Heiligkeit. | 2. Mose 19,12–13
+Was geschah am dritten Tag am Berg? | Donner, Blitze und Posaunenschall | Stille, Nebel und Schneefall | Regen, Flut und ein Regenbogen | Feuerregen auf das ganze Lager | Der ganze Berg rauchte und bebte. | 2. Mose 19,16–18
+Wie antwortete das Volk auf Gottes Angebot des Bundes? | „Alles, was der HERR geredet hat, wollen wir tun“ | „Lass uns erst die Bedingungen in Ruhe prüfen“ | „Wir wollen lieber nach Ägypten zurückkehren“ | „Mose soll allein für uns alle entscheiden“ | Wie schwer das wird, zeigt schon das goldene Kalb. | 2. Mose 19,8
+
+# 2Mo 20
+Womit beginnen die Zehn Gebote? | Mit der Erinnerung an die Befreiung | Mit der Drohung einer Strafe | Mit dem Gebot der Elternliebe | Mit der Erschaffung der Welt | „Ich bin der HERR, dein Gott, der dich aus Ägyptenland geführt hat.“ | 2. Mose 20,2
+Ordne diese Gebote nach ihrer Reihenfolge. | Keine anderen Götter haben > Den Sabbat heiligen > Vater und Mutter ehren > Nicht töten > Nicht begehren | Zuerst geht es um Gott, dann um den Nächsten. | 2. Mose 20,3–17
+Womit wird das Sabbatgebot hier begründet? | Gott ruhte am siebten Tag | Israel war in Ägypten versklavt | Mose war erschöpft | Die Felder brauchen Ruhe | In 5. Mose 5 wird dagegen mit der Sklaverei begründet. | 2. Mose 20,11; 5. Mose 5,15
+Welches Gebot ist mit der Verheißung eines langen Lebens verbunden? | Vater und Mutter ehren | Nicht stehlen | Keine Bilder machen | Nicht falsch aussagen | Paulus nennt es das erste Gebot mit einer Verheißung. | 2. Mose 20,12; Epheser 6,2–3
+Was verbietet das letzte Gebot? | Zu begehren, was dem Nächsten gehört | Mit Fremden Handel zu treiben | Am Sabbat Feuer zu machen | Den Namen des Königs zu lästern | Es zielt auf das Herz, nicht erst auf die Tat. | 2. Mose 20,17
+Worum bat das Volk, als es Donner und Rauch wahrnahm? | Mose solle mit ihnen reden, nicht Gott | Aaron solle ein Götterbild machen | Sie wollten näher an den Berg kommen | Gott solle lauter zu ihnen sprechen | Sie hatten Angst zu sterben. | 2. Mose 20,18–19
+Wie ist es den Israeliten erlaubt, einen Altar aus Steinen zu bauen? | Aus unbehauenen Steinen | Aus vergoldeten Steinen | Nur mit zwölf Stufen | Nur aus schwarzem Marmor | Mit dem Meißel würden sie ihn entweihen. | 2. Mose 20,25
+Gott verbietet nur, andere Götter anzubeten. Bilder zur Verehrung sind erlaubt. | falsch | Auch das Anfertigen und Anbeten von Götterbildern wird untersagt. | 2. Mose 20,4–5
+
+# Mt 19
+Worauf beruft sich Jesus in der Frage nach der Ehescheidung? | Auf die Schöpfung von Mann und Frau | Auf das Urteil des Hohen Rates | Auf das Beispiel Davids | Auf ein Gesetz der Römer | „Was Gott zusammengefügt hat, soll der Mensch nicht scheiden.“ | Matthäus 19,4–6
+Warum hatte Mose laut Jesus den Scheidebrief erlaubt? | Wegen der Härte ihrer Herzen | Wegen der langen Wüstenreise | Wegen des Drucks der Ägypter | Wegen der vielen Kinder | Am Anfang war es nicht so. | Matthäus 19,7–8
+Was sagte Jesus, als die Jünger die Kinder abweisen wollten? | „Solchen gehört das Himmelreich“ | „Sie sollen am Sabbat wiederkommen“ | „Bringt zuerst ihre Väter zu mir“ | „Sie verstehen es noch nicht“ | Er legte ihnen die Hände auf. | Matthäus 19,13–15
+Was fehlte dem reichen jungen Mann noch? | Seinen Besitz zu verkaufen und Jesus zu folgen | Ein weiteres Opfer im Tempel darzubringen | Das Gesetz des Mose auswendig zu lernen | Eine Zeit lang in der Wüste zu fasten | Er ging traurig weg, denn er hatte viele Güter. | Matthäus 19,20–22
+Womit vergleicht Jesus, wie schwer es Reiche haben? | Mit einem Kamel und einem Nadelöhr | Mit einem Fisch auf trockenem Land | Mit einem Ochsen vor dem Berg | Mit einem Vogel ohne Flügel | Die Jünger erschraken und fragten, wer dann gerettet werden könne. | Matthäus 19,23–25
+Wie antwortet Jesus auf die Frage, wer gerettet werden kann? | Bei Gott sind alle Dinge möglich | Nur wer alles verschenkt | Nur die Zwölf und ihre Familien | Das weiß kein Mensch auf Erden | Rettung ist nie menschliche Leistung. | Matthäus 19,26
+Was verheißt Jesus den Zwölf? | Zwölf Throne, um Israel zu richten | Zwölf Städte, um darin zu wohnen | Zwölf Körbe voller Brot | Zwölf Jahre ohne Verfolgung | Und jeder, der um seinetwillen etwas verlässt, empfängt ewiges Leben. | Matthäus 19,28–29
+
+# 2Mo 21
+Wann sollte ein hebräischer Sklave freigelassen werden? | Im siebten Jahr | Nach vierzig Jahren | Im zweiten Jahr | Erst nach dem Tod des Herrn | Er sollte nichts dafür bezahlen müssen. | 2. Mose 21,2
+Woran erkannte man einen Sklaven, der freiwillig für immer blieb? | An einem durchbohrten Ohr | An einem goldenen Ring | An einer Narbe an der Hand | An einem roten Gewand | Er tat es, weil er seinen Herrn und seine Familie liebte. | 2. Mose 21,5–6
+Was stand auf Menschenraub? | Der Tod | Eine Geldstrafe | Die Verbannung | Vierzig Schläge | Das galt, ob der Geraubte verkauft war oder noch gefunden wurde. | 2. Mose 21,16
+Was wollte die Regel „Auge um Auge“ erreichen? | Die Strafe soll dem Schaden entsprechen | Jeder darf sich selbst rächen | Blinde sollen nicht arbeiten | Richter sollen wegsehen | Jesus geht in der Bergpredigt noch darüber hinaus. | 2. Mose 21,23–25; Matthäus 5,38–39
+Wann haftete der Besitzer eines stößigen Rindes besonders schwer? | Wenn er vorher gewarnt worden war | Wenn es besonders teuer war | Wenn es am Sabbat geschah | Wenn das Tier noch jung war | Wer eine Gefahr kennt, trägt Verantwortung. | 2. Mose 21,28–29
+Unter welchen Umständen bot Gott einem Totschläger einen Zufluchtsort? | Wenn er nicht mit Absicht gehandelt hatte | Wenn er dem Opfer Geld bezahlte | Wenn er aus einer Priesterfamilie kam | Wenn er sieben Jahre lang geflohen war | Später wurden dafür eigene Zufluchtsstädte bestimmt. | 2. Mose 21,12–14; 4. Mose 35,11
+
+# 2Mo 22
+Wen durfte Israel nicht bedrücken, weil es selbst in Ägypten fremd war? | Den Fremdling | Den Händler | Den Nachbarn | Den Priester | Eigene Leiderfahrung soll zu Mitgefühl führen. | 2. Mose 22,20
+Was sagt Gott über Witwen und Waisen, die zu ihm schreien? | Er wird ihr Schreien erhören | Er wird sie in die Fremde senden | Sie sollen sich an den König wenden | Sie sollen schweigend warten | Wer sie bedrückt, bekommt es mit Gott selbst zu tun. | 2. Mose 22,21–23
+Was war beim Verleihen von Geld an Arme verboten? | Zinsen zu verlangen | Einen Zeugen zu rufen | Ein Pfand anzunehmen | Es aufzuschreiben | Die Not des anderen soll kein Geschäft werden. | 2. Mose 22,24
+Bis wann musste ein gepfändeter Mantel zurückgegeben werden? | Bis zum Sonnenuntergang | Bis zum nächsten Neumond | Bis zum Ende der Ernte | Bis zum siebten Jahr | Der Arme brauchte ihn als Decke. Gott sagt: „Ich bin gnädig.“ | 2. Mose 22,25–26
+Was musste ein Dieb tun, bei dem das gestohlene Tier lebend gefunden wurde? | Doppelt erstatten | Es einfach zurückbringen | Das Land verlassen | Es im Tempel opfern | Es geht um Wiedergutmachung für den Geschädigten. | 2. Mose 22,3
+Was musste geschehen, wenn ein Feuer das Korn eines anderen vernichtete? | Der Verursacher musste den Schaden ersetzen | Die Nachbarn mussten es gemeinsam löschen | Der Besitzer musste ein Opfer bringen | Die Ältesten mussten das Los werfen | Auch wer ohne Absicht schadet, muss dafür einstehen. | 2. Mose 22,5
+Was ist nach diesem Kapitel über die Obersten des Volkes verboten? | Sie zu verfluchen | Sie zu befragen | Sie zu besuchen | Sie zu beschenken | Paulus zitiert diesen Satz vor dem Hohen Rat. | 2. Mose 22,27; Apostelgeschichte 23,5
+
+# Mt 20,1-16
+Wofür suchte der Hausherr Arbeiter? | Für seinen Weinberg | Für sein Kornfeld | Für sein Fischerboot | Für seinen Hausbau | Er ging vom frühen Morgen bis zum späten Nachmittag immer wieder hinaus. | Matthäus 20,1–7
+Welchen Lohn vereinbarte er mit den Ersten? | Einen Denar für den Tag | Zwei Denare für den Tag | Ein Talent für die Woche | Einen Teil der Ernte | Das war ein üblicher Tageslohn. | Matthäus 20,2
+Warum standen die Letzten noch ohne Arbeit auf dem Markt? | Niemand hatte sie eingestellt | Sie waren zu spät aufgestanden | Sie wollten mehr Geld haben | Sie hatten schon gearbeitet | Der Hausherr schickte auch sie noch in den Weinberg. | Matthäus 20,6–7
+Wer wurde am Abend zuerst ausgezahlt? | Die Letzten | Die Ersten | Die Ältesten | Die Fleißigsten | So sahen die Ersten, was die anderen bekamen. | Matthäus 20,8–9
+Worüber ärgerten sich die Ersten? | Alle bekamen gleich viel | Sie bekamen gar nichts | Der Lohn kam zu spät | Die Letzten bekamen mehr | Sie hatten die Last und Hitze des ganzen Tages getragen. | Matthäus 20,10–12
+Mit welcher Frage deckt der Hausherr ihren Neid auf? | „Siehst du scheel drein, weil ich so gütig bin?“ | „Hast du denn heute wirklich gearbeitet?“ | „Warum bist du nicht früher gekommen?“ | „Wer hat dich zum Aufseher gemacht?“ | Er tat ihnen kein Unrecht: Sie bekamen, was vereinbart war. | Matthäus 20,13–15
+Was zeigt das Gleichnis über das Himmelreich? | Gott schenkt aus Güte, nicht nach Leistung | Gott bezahlt nur die Fleißigen | Gott beruft nur am frühen Morgen | Gott rechnet jede Stunde einzeln ab | Die Letzten werden die Ersten sein und die Ersten die Letzten. | Matthäus 20,15–16
+
+# 2Mo 23
+Was sollte man tun, wenn sich das Rind oder der Esel des Feindes verirrt hat? | Ihn zurückbringen | Ihn behalten | Ihn freilassen | Ihn verkaufen | Die Feindesliebe der Bergpredigt hat Wurzeln im Gesetz. | 2. Mose 23,4–5; Matthäus 5,44
+Wem sollte das Land im siebten Jahr Nahrung geben? | Den Armen und den Tieren | Den Priestern und Königen | Den Soldaten und Wächtern | Den Händlern aus der Fremde | In diesem Jahr blieb der Acker unbestellt. | 2. Mose 23,10–11
+Wie oft im Jahr sollten die Männer vor dem HERRN erscheinen? | Dreimal | Einmal | Siebenmal | Zwölfmal | Beim Fest der ungesäuerten Brote, beim Erntefest und beim Fest der Lese. | 2. Mose 23,14–17
+Warum soll man keine Geschenke annehmen, wenn man richtet? | Bestechung macht Sehende blind | Geschenke gehören dem Priester | Der Geber könnte arm werden | Nur der König darf schenken | Recht soll weder nach Mehrheit noch nach Geld gesprochen werden. | 2. Mose 23,2.8
+Wen will Gott vor Israel hersenden? | Einen Engel | Einen Propheten | Einen Stern | Ein Heer | Das Volk soll auf seine Stimme hören, denn Gottes Name ist in ihm. | 2. Mose 23,20–21
+Wie wollte Gott die Völker Kanaans vertreiben? | Nach und nach | An einem einzigen Tag | Durch eine große Flut | Gar nicht | Sonst wäre das Land verwildert. | 2. Mose 23,29–30
+Was sollte Israel mit den Göttern der anderen Völker tun? | Ihre Steinmale zerschlagen | Ihre Tempel nur schließen | Ihnen an Festen opfern | Mit ihnen einen Bund schließen | Sie würden dem Volk sonst zur Falle werden. | 2. Mose 23,24.32–33
+
+# 2Mo 24
+Was baute Mose am Fuß des Berges? | Einen Altar und zwölf Steinmale | Ein Zelt und sieben Leuchter | Eine Mauer und zwei Tore | Einen Turm und drei Stufen | Die Steinmale standen für die zwölf Stämme. | 2. Mose 24,4
+Womit besprengte Mose das Volk? | Mit Blut | Mit Öl | Mit Wein | Mit Wasser | „Das ist das Blut des Bundes.“ Jesus greift das beim Abendmahl auf. | 2. Mose 24,8; Matthäus 26,28
+Was las Mose dem Volk vor? | Das Buch des Bundes | Das Buch der Könige | Einen Brief des Pharao | Die Liste der Stämme | Das Volk versprach erneut, allem zu gehorchen. | 2. Mose 24,7
+Was sahen Mose, Aaron, Nadab, Abihu und siebzig Älteste auf dem Berg? | Den Gott Israels | Das Land Kanaan | Die Bundeslade | Den Untergang Ägyptens | Unter seinen Füßen war es wie Saphir, und sie aßen und tranken. | 2. Mose 24,9–11
+Wie lange blieb Mose auf dem Berg? | Vierzig Tage und Nächte | Sieben Tage und Nächte | Drei Tage und Nächte | Eine ganze Jahreszeit | Auch Jesus fastete vierzig Tage in der Wüste. | 2. Mose 24,18; Matthäus 4,2
+Wer begleitete Mose ein Stück weiter auf den Berg? | Josua | Aaron | Hur | Jitro | Aaron und Hur blieben zurück, um Streitfälle zu klären. | 2. Mose 24,13–14
+
+# Mt 20,17-34
+Was kündigt Jesus den Zwölf auf dem Weg nach Jerusalem an? | Sein Leiden, Sterben und Auferstehen | Seine Krönung durch das ganze Volk | Die Zerstörung der Stadt Jericho | Die Befreiung der Gefangenen Roms | Zum ersten Mal kündigt er dabei an, dass er gekreuzigt wird. | Matthäus 20,17–19
+Worum bat die Mutter von Jakobus und Johannes? | Um Ehrenplätze für ihre Söhne | Um Heilung für ihren Mann | Um Geld für die Reise | Um Schutz vor den Römern | Sie dachte an die Plätze rechts und links im Reich Jesu. | Matthäus 20,20–21
+Was meint Jesus mit dem „Kelch“, den er trinken wird? | Sein Leiden | Den Wein beim Fest | Den Lohn der Jünger | Seinen Sieg über Rom | In Gethsemane betet er, dass dieser Kelch vorübergehe. | Matthäus 20,22; 26,39
+Wie wird man nach Jesus unter den Jüngern groß? | Indem man den anderen dient | Indem man am längsten dabei ist | Indem man die meisten tauft | Indem man über andere herrscht | Bei den Völkern herrschen die Mächtigen, bei ihnen soll es anders sein. | Matthäus 20,25–27
+Ergänze: „Der Menschensohn ist nicht gekommen, dass er sich dienen lasse, sondern dass er diene und …“ | „… gebe sein Leben als Lösegeld für viele“ | „… baue den Tempel in drei Tagen neu auf“ | „… führe Israel in die Freiheit zurück“ | „… lehre das Gesetz allen Völkern der Erde“ | Ein Lösegeld kaufte Sklaven oder Gefangene frei. | Matthäus 20,28
+Bei welcher Stadt heilte Jesus zwei Blinde? | Bei Jericho | Bei Bethanien | Bei Kapernaum | Bei Samaria | Das Volk wollte sie zum Schweigen bringen, aber sie riefen umso lauter. | Matthäus 20,29–31
+Was fragte Jesus die Blinden? | „Was wollt ihr, dass ich euch tun soll?“ | „Wie lange seid ihr schon blind?“ | „Wer von euren Eltern hat gesündigt?“ | „Könnt ihr mir dafür etwas geben?“ | Danach folgten sie ihm nach. | Matthäus 20,32–34
+
+# 2Mo 25
+Was sollte Israel für den HERRN bauen? | Ein Heiligtum, damit er unter ihnen wohnt | Einen Palast, damit Mose dort regieren kann | Eine Festung, damit sie vor Feinden sicher sind | Einen Turm, damit alle es sehen können | Der Gedanke von Gottes Wohnen bei uns gipfelt in Jesus. | 2. Mose 25,8; Johannes 1,14
+Von wem sollten die Gaben dafür kommen? | Von jedem, der freiwillig gibt | Von den Ältesten allein | Von den Ägyptern als Strafe | Von jeder Familie gleich viel | Gold, Silber, Stoffe, Öl und Edelsteine wurden gebraucht. | 2. Mose 25,2–7
+Was kam in die Bundeslade? | Das Zeugnis, das Gott Mose gab | Das Gold aus Ägypten | Die Gebeine Josefs | Das Öl für den Leuchter | Gemeint sind die Tafeln mit den Geboten. | 2. Mose 25,16; 5. Mose 10,5
+Was stand auf dem Deckel der Lade? | Zwei goldene Cherubim | Zwei silberne Löwen | Zwölf Edelsteine | Ein brennender Leuchter | Dort wollte Gott Mose begegnen und mit ihm reden. | 2. Mose 25,18–22
+Was sollte immer auf dem goldbezogenen Tisch liegen? | Schaubrote | Opferfleisch | Schriftrollen | Früchte | Von solchen Broten aß später David in seiner Not. | 2. Mose 25,30; Matthäus 12,4
+Wie viele Lampen trug der goldene Leuchter? | Sieben | Zwölf | Drei | Zehn | Er war verziert wie ein blühender Mandelbaum. | 2. Mose 25,31–37
+Wonach sollte Mose sich beim Bau richten? | Nach dem Muster, das er auf dem Berg sah | Nach den Tempeln, die er aus Ägypten kannte | Nach den Wünschen der zwölf Stämme | Nach einem Plan von Jitro aus Midian | Der Hebräerbrief sieht darin ein Abbild des himmlischen Heiligtums. | 2. Mose 25,9.40; Hebräer 8,5
+
+# 2Mo 26
+Woraus bestanden die inneren Decken der Stiftshütte? | Aus feinem Leinen mit Cherubim | Aus Kamelhaar mit goldenen Sternen | Aus Schafwolle ohne jede Verzierung | Aus Seide mit eingewebten Löwen | Darüber lagen Decken aus Ziegenhaar und Fellen. | 2. Mose 26,1.7.14
+Was trennte das Heilige vom Allerheiligsten? | Ein Vorhang | Eine Mauer | Ein Wasserbecken | Eine Treppe | Beim Tod Jesu zerriss der Vorhang im Tempel von oben bis unten. | 2. Mose 26,33; Matthäus 27,51
+Was stand im Allerheiligsten? | Die Bundeslade | Der Leuchter | Der Brandopferaltar | Der Schaubrottisch | Tisch und Leuchter standen davor im Heiligen. | 2. Mose 26,34–35
+Aus welchem Holz waren die Bretter? | Akazie | Zeder | Ölbaum | Zypresse | Sie wurden mit Gold überzogen. | 2. Mose 26,15.29
+Worauf standen die Bretter? | Auf silbernen Füßen | Auf steinernen Säulen | Direkt auf dem Sand | Auf hölzernen Rädern | So ließ sich das Heiligtum auf der Wanderung auf- und abbauen. | 2. Mose 26,19
+Womit wurden die Teile der Leinendecke verbunden? | Mit goldenen Haken | Mit Lederriemen | Mit eisernen Nägeln | Mit roten Bändern | So wurde die Wohnung ein Ganzes. | 2. Mose 26,6
 `);
