@@ -105,9 +105,17 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
 .stand td{padding:10px 0;border-bottom:1px solid var(--linie)}
 .stand td:last-child{text-align:right}
 
-input[type=date],textarea{font:inherit;color:inherit;border:1px solid var(--linie);border-radius:12px;background:var(--flaeche)}
-input[type=date]{min-height:48px;padding:8px 12px}
-textarea{display:block;width:100%;min-height:38vh;padding:14px 16px;margin-top:14px;resize:vertical;line-height:1.5}
+textarea{display:block;width:100%;min-height:104px;padding:12px 14px;margin-top:8px;font:inherit;line-height:1.5;color:inherit;border:1px solid var(--linie);border-radius:12px;background:var(--flaeche);resize:vertical}
+.feld{display:block;margin-top:20px;font-weight:650}
+.kalkopf{display:flex;align-items:center;gap:8px;margin-top:14px}
+.kalkopf h2{flex:1}
+.kal{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;margin:8px 0 22px;text-align:center}
+.kal span{padding:4px 0;font-size:13px;color:var(--leise)}
+.kal button{position:relative;height:44px;padding:0 0 6px;border:0;border-radius:12px;background:none}
+.kal .istheute{font-weight:700;color:var(--akzent)}
+.kal .voll{background:var(--morgen);color:var(--morgen-text)}
+.kal .voll::after{content:"";position:absolute;left:50%;bottom:6px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:currentColor}
+.kal button[aria-pressed=true]{box-shadow:inset 0 0 0 2.5px var(--akzent)}
 .notiz{display:block;width:100%;padding:12px 0;border:0;border-bottom:1px solid var(--linie);background:none;text-align:left}
 .notiz span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--leise)}
 
@@ -388,26 +396,49 @@ function quizErgebnis() {
 }
 
 /* ── Notizen ── */
-const notizen = lies(":notizen", {});
-let notizTag = iso(heute());
+const FELDER = [["w", "Was ist mir klar oder wichtig geworden?"], ["f", "Welche Fragen habe ich?"], ["v", "Welche Verse möchte ich mir merken?"]];
+const notizen = {};
+// Je Tag { w, f, v }. Ältere Notizen waren ein einziger Text und kommen ins erste Feld.
+for (const [d, n] of Object.entries(lies(":notizen", {}))) {
+  if (!gueltig(d) || !n) continue;
+  notizen[d] = typeof n === "string" ? { w: n } : Object.fromEntries(FELDER.filter(([x]) => typeof n[x] === "string" && n[x].trim()).map(([x]) => [x, n[x]]));
+  if (!Object.keys(notizen[d]).length) delete notizen[d];
+}
+let notizTag = iso(heute()), kalMonat = notizTag.slice(0, 7);
 const sicher = t => t.replace(/[&<>"]/g, c => "&#" + c.charCodeAt(0) + ";");
+const waehleTag = d => { notizTag = d; kalMonat = d.slice(0, 7); };
+function kalender() {
+  const erster = ausIso(kalMonat + "-01"), tage = new Date(erster.getFullYear(), erster.getMonth() + 1, 0).getDate();
+  let s = `<div class="kalkopf"><h2>${fmt(erster, { month: "long", year: "numeric" })}</h2>
+    <button class="rund" data-a="kalZurueck" aria-label="Vorheriger Monat"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="rund" data-a="kalVor" aria-label="Nächster Monat"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    <div class="kal">${["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"].map(t => `<span>${t}</span>`).join("")}`;
+  for (let t = 1; t <= tage; t++) {
+    const d = kalMonat + "-" + String(t).padStart(2, "0");
+    s += `<button data-kal="${d}" class="${d === iso(heute()) ? "istheute" : ""} ${notizen[d] ? "voll" : ""}" aria-pressed="${d === notizTag}" aria-label="${datumLang(d)}${notizen[d] ? ", mit Notiz" : ""}" ${t === 1 ? `style="grid-column-start:${(erster.getDay() + 6) % 7 + 1}"` : ""}>${t}</button>`;
+  }
+  return s + "</div>";
+}
 function zeigeNotizen() {
-  const ids = nachDatum.get(notizTag) || [], andere = Object.keys(notizen).filter(d => d !== notizTag).sort().reverse();
-  return `<h1>Notizen</h1><div class="reihe" style="align-items:center"><input type="date" id="notizTag" aria-label="Tag der Notiz" value="${notizTag}">${notizTag === iso(heute()) ? `<span class="leise">Heute</span>` : `<button class="knopf" data-a="notizHeute">Heute</button>`}</div>
-  ${ids.length ? `<p class="leise" style="margin-top:12px">${ids.flatMap(i => [TAGE[i].morgens, TAGE[i].abends]).map(lang).join(" und ")}</p>` : ""}
-  <textarea id="notiz" aria-label="Notiz für ${datumLang(notizTag)}" placeholder="Was ist dir beim Lesen wichtig geworden?">${sicher(notizen[notizTag] || "")}</textarea>
-  <p class="leise" id="notizStand" style="margin-top:8px">Wird beim Schreiben automatisch gespeichert.</p>
-  ${andere.length ? `<div class="block"><h2>Weitere Notizen</h2>${andere.map(d => `<button class="notiz" data-notiz="${sicher(d)}">${fmt(ausIso(d), { day: "numeric", month: "long", year: "numeric" })}<span>${sicher(String(notizen[d]).trim().split("\n")[0])}</span></button>`).join("")}</div>` : ""}`;
+  const ids = nachDatum.get(notizTag) || [], n = notizen[notizTag] || {}, istHeute = notizTag === iso(heute());
+  const andere = Object.keys(notizen).filter(d => d !== notizTag).sort().reverse();
+  return `<h1>Notizen</h1>${kalender()}
+  <div class="zeile"><h2>${istHeute ? "Heute, " : ""}${fmt(ausIso(notizTag), { weekday: "long", day: "numeric", month: "long" })}</h2></div>
+  ${ids.length ? `<p class="leise">${ids.flatMap(i => [TAGE[i].morgens, TAGE[i].abends]).map(lang).join(" und ")}</p>` : ""}
+  ${istHeute && kalMonat === notizTag.slice(0, 7) ? "" : `<div class="reihe"><button class="knopf" data-a="notizHeute">Zurück zu heute</button></div>`}
+  ${FELDER.map(([x, titel]) => `<label class="feld" for="notiz-${x}">${titel}</label><textarea id="notiz-${x}" data-feld="${x}">${sicher(n[x] || "")}</textarea>`).join("")}
+  <p class="leise" id="notizStand" style="margin-top:8px">Alles ist freiwillig und wird beim Schreiben gespeichert.</p>
+  ${andere.length ? `<div class="block"><h2>Weitere Notizen</h2>${andere.map(d => `<button class="notiz" data-notiz="${d}">${fmt(ausIso(d), { day: "numeric", month: "long", year: "numeric" })}<span>${sicher(Object.values(notizen[d])[0].trim().split("\n")[0])}</span></button>`).join("")}</div>` : ""}`;
 }
 document.addEventListener("input", e => {
-  if (e.target.id !== "notiz") return;
-  const t = e.target.value;
-  if (t.trim()) notizen[notizTag] = t; else delete notizen[notizTag];
+  const x = e.target.dataset.feld; if (!x) return;
+  const n = {};
+  document.querySelectorAll("[data-feld]").forEach(f => { if (f.value.trim()) n[f.dataset.feld] = f.value; });
+  const voll = Object.keys(n).length > 0;
+  if (voll) notizen[notizTag] = n; else delete notizen[notizTag];
   schreib(":notizen", notizen); dauerhaft();
+  const k = $(`[data-kal="${notizTag}"]`); if (k) k.classList.toggle("voll", voll);
   $("#notizStand").textContent = "Gespeichert.";
-});
-document.addEventListener("change", e => {
-  if (e.target.id === "notizTag" && gueltig(e.target.value)) { notizTag = e.target.value; zeige(); }
 });
 const dauerhaft = () => { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); };
 
@@ -446,7 +477,9 @@ const AKTION = {
   weiter() { lauf.i++; zeige(true); $(".frage").focus({ preventScroll: true }); },
   zuDenKapiteln() { lauf = null; tab = "heute"; zeige(true); },
   quizEnde() { lauf = null; zeige(true); },
-  notizHeute() { notizTag = iso(heute()); zeige(); },
+  notizHeute() { waehleTag(iso(heute())); zeige(); },
+  kalZurueck() { kalMonat = iso(plus(ausIso(kalMonat + "-01"), -1)).slice(0, 7); zeige(); },
+  kalVor() { kalMonat = iso(plus(ausIso(kalMonat + "-28"), 4)).slice(0, 7); zeige(); },
   async neu() {
     if (!await frage(`Alle Haken und Quizergebnisse löschen und neu beginnen? Deine Notizen bleiben. Das lässt sich nicht rückgängig machen.`, "Löschen")) return;
     stand = { start: heute().getFullYear() + "-01-01", gelesen: new Set() }; berechne(); sichern(); quiz.a = {}; quiz.w = {}; schreib(":quiz", quiz); gezeigt = heute(); monat = null; zeige(true); melde("Neuer Durchgang begonnen.");
@@ -454,7 +487,7 @@ const AKTION = {
 };
 document.addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b) return;
-  const { k, a, monat: m, tab: t, wahl, platz, wort, notiz } = b.dataset;
+  const { k, a, monat: m, tab: t, wahl, platz, wort, notiz, kal } = b.dataset;
   if (k && zu(k)) {
     const d = termine[parseInt(k)];
     frage(`Die Kapitel vom ${fmt(d, { day: "numeric", month: "long" })} kannst du abhaken, wenn du das Quiz zu diesem Tag einmal durchgenommen hast.`, "Zum Quiz")
@@ -464,7 +497,7 @@ document.addEventListener("click", e => {
     sichern(); zeige(); $(`[data-k="${k}"]`).focus({ preventScroll: true });
     dauerhaft();
   } else if (m) { monat = m; zeige(); $(`[data-monat="${m}"]`).focus({ preventScroll: true }); }
-  else if (t) { gezeigt = heute(); notizTag = iso(gezeigt); lauf = null; tab = t; zeige(true); }
+  else if (t) { gezeigt = heute(); waehleTag(iso(gezeigt)); lauf = null; tab = t; zeige(true); }
   else if (wahl) {
     const f = lauf.fragen[lauf.i], soll = f.a ? f.a[0] : f.wahr ? "Richtig" : "Falsch";
     document.querySelectorAll(".antwort").forEach((x, i) => { x.disabled = true; if (lauf.opt[i] === soll) x.classList.add("richtig"); else if (x === b) x.classList.add("daneben"); });
@@ -472,12 +505,13 @@ document.addEventListener("click", e => {
   }
   else if (wort) { lauf.ist[lauf.ist.indexOf(null)] = +wort; $("#feld").innerHTML = reihenfolge(lauf.fragen[lauf.i]); }
   else if (platz) { lauf.ist[platz] = null; $("#feld").innerHTML = reihenfolge(lauf.fragen[lauf.i]); }
-  else if (notiz) { notizTag = notiz; zeige(true); }
+  else if (notiz) { waehleTag(notiz); zeige(true); }
+  else if (kal) { waehleTag(kal); zeige(); $(`[data-kal="${kal}"]`).focus({ preventScroll: true }); }
   else if (a) { AKTION[a](); const n = $(`[data-a="${a}"]`); if (n && !$("#dialog").open) n.focus({ preventScroll: true }); }
 });
 // Nach Mitternacht beim Zurückkehren auf den neuen Tag springen
 document.addEventListener("visibilitychange", () => {
-  if (!document.hidden && iso(heute()) !== letzterTag) { letzterTag = iso(heute()); gezeigt = heute(); notizTag = letzterTag; lauf = null; zeige(); }
+  if (!document.hidden && iso(heute()) !== letzterTag) { letzterTag = iso(heute()); gezeigt = heute(); waehleTag(letzterTag); lauf = null; zeige(); }
 });
 
 zeige();
