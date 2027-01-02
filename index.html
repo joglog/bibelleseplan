@@ -4,25 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Bibelleseplan</title>
-<meta name="theme-color" content="#eef1f6" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#10131c" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#17213d">
 <meta name="apple-mobile-web-app-title" content="Leseplan">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-180.png">
 <style>
 :root{
-  --bg:#eef1f6; --flaeche:#fff; --text:#1b2236; --leise:#59627a; --linie:#d6dce8;
-  --akzent:#2f3f8f; --auf-akzent:#fff;
-  --morgen:#c9efcb; --morgen-text:#12401a; --abend:#ffd0cc; --abend-text:#5c1512; --gelesen:#2e7d32;
+  --bg:#17213d; --flaeche:#22305a; --text:#e9eefb; --leise:#b4c0e0; --linie:#3a4a7a; --blei:#0a1022;
+  --akzent:#e9eefb; --auf-akzent:#17213d;
+  --morgen:#c3f2be; --morgen-text:#123d1e; --abend-text:#4b1236; --falsch:#ffb9b0; --falsch-text:#5c1512; --gelesen:#25823f;
   --serif:Georgia,"Noto Serif","Times New Roman",serif;
-  color-scheme:light dark;
+  color-scheme:dark;
 }
-@media (prefers-color-scheme:dark){:root{
-  --bg:#10131c; --flaeche:#1a1f2d; --text:#e9ecf5; --leise:#a1aac2; --linie:#2d3448;
-  --akzent:#a9b7ff; --auf-akzent:#141a3a;
-  --morgen:#a9dbad; --morgen-text:#0d3315; --abend:#f3b3ad; --abend-text:#4a0f0c; --gelesen:#2e7d32;
-}}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
@@ -41,77 +35,88 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
 .rund{width:46px;height:46px;border-radius:50%;border:1px solid var(--linie);background:var(--flaeche);display:grid;place-items:center;padding:0}
 .rund:disabled{opacity:.35;cursor:default}
 
-.lesung{display:flex;align-items:center;gap:16px;width:100%;min-height:132px;padding:20px;margin-bottom:12px;border:0;border-radius:20px;text-align:left}
-.lesung>span:first-child{flex:1;min-width:0}
-.lesung small{display:block;font-size:15px;margin-bottom:4px}
-.lesung b{display:block;font:400 27px/1.2 var(--serif);overflow-wrap:break-word;hyphens:auto}
-.lesung.m{background:var(--morgen);color:var(--morgen-text)}
-.lesung.a{background:var(--abend);color:var(--abend-text)}
+/* Zwei Fenster: farbige Scheiben, die Bleistege sind die Lücken dazwischen */
+.fenster{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+.lesung{--n:8;container-type:inline-size;display:grid;grid-template:86px minmax(118px,auto) 92px/1fr 1fr;gap:4px;min-width:0;width:100%;padding:0;border:4px solid var(--blei);border-radius:999px 999px 6px 6px;overflow:hidden;background:var(--blei);text-align:center}
+.lesung>span{min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.lesung .text,.lesung .unten{grid-column:1/3}
+.lesung .text{padding:10px 4px}
+.lesung small{font-size:16px;margin-bottom:4px}
+.lesung b{font:400 min(27px,calc(160cqi/var(--n)))/1.2 var(--serif)}
+.lesung b+b{font-size:min(25px,17cqi)}
+.lesung.m{color:var(--morgen-text)}
+.lesung.m .s1{background:#a3e5a4} .lesung.m .s2{background:#dcf9d2} .lesung.m .text{background:#c3f2be} .lesung.m .unten{background:#93dc9b}
+.lesung.a{color:var(--abend-text)}
+.lesung.a .s1{background:#ffdc7c} .lesung.a .s2{background:#ffb85c} .lesung.a .text{background:#ff9f7a} .lesung.a .unten{background:#d98fc4}
+.mosaik{display:grid;grid-template-columns:repeat(16,1fr);gap:4px;margin:10px 0 12px}
+.mosaik span{display:grid;gap:2px}
+.mosaik i{height:13px;background:#2d3c69}
+.mosaik .m{background:#a3e5a4} .mosaik .a{background:#ffa868}
 .kreis{width:52px;height:52px;border-radius:50%;border:2.5px solid currentColor;display:grid;place-items:center;flex:none}
 .kreis svg{width:30px;height:30px;stroke-width:3;visibility:hidden}
 [aria-pressed=true] .kreis svg,.lesung .zu svg{visibility:visible}
 .kreis.zu{border-style:dashed}
 .lesung .zu svg{stroke-width:2;width:26px;height:26px}
-.lesung.m[aria-pressed=true] .kreis{background:var(--morgen-text);color:var(--morgen);border-color:var(--morgen-text)}
-.lesung.a[aria-pressed=true] .kreis{background:var(--abend-text);color:var(--abend);border-color:var(--abend-text)}
+.lesung[aria-pressed=true] .kreis{background:var(--gelesen);border-color:var(--gelesen);color:#fff}
 .zusatz{margin:18px 0 10px}
 
 .block{margin-top:26px}
 .zeile{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-.balken{height:10px;border-radius:5px;background:var(--linie);overflow:hidden;margin:10px 0 6px}
-.balken i{display:block;height:100%;background:var(--akzent)}
-.knopf{min-height:48px;padding:10px 18px;border-radius:12px;border:1px solid var(--linie);background:var(--flaeche);font-weight:600}
+.knopf{min-height:48px;padding:10px 18px;border-radius:6px;border:1px solid var(--linie);background:var(--flaeche);font-weight:600}
 .knopf.voll{background:var(--akzent);border-color:var(--akzent);color:var(--auf-akzent)}
 .knopf:disabled{opacity:.5;cursor:default}
 .reihe{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
-.hinweis{display:flex;align-items:center;gap:12px;padding:14px 14px 14px 18px;border-radius:16px;background:var(--flaeche);border:1px solid var(--linie)}
+.hinweis{display:flex;align-items:center;gap:12px;padding:14px 14px 14px 18px;border-radius:6px;background:var(--flaeche);border:3px solid var(--blei)}
+.hinweis .knopf{background:none;border-color:var(--leise)}
 .hinweis span{flex:1}
 
-.monate{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:18px 0 24px}
-.monate button{min-height:54px;padding:6px 4px 8px;border-radius:12px;border:1px solid var(--linie);background:var(--flaeche);font-size:15px}
-.monate button[aria-current]{background:var(--akzent);color:var(--auf-akzent);border-color:var(--akzent)}
-.monate small{display:block;font-size:13px;opacity:.85}
+.monate{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin:18px 0 24px;padding:4px;background:var(--blei);border-radius:30px 30px 6px 6px}
+.monate button{min-height:54px;padding:6px 0 8px;border-radius:2px;border:0;background:var(--flaeche);font-size:16px}
+.monate button:first-child{border-top-left-radius:26px}
+.monate button:nth-child(6){border-top-right-radius:26px}
+.monate button[aria-current]{background:var(--akzent);color:var(--auf-akzent)}
+.monate small{display:block;font-size:13px}
 .liste{list-style:none;margin:10px 0 0;padding:0}
-.liste li{display:grid;grid-template-columns:42px 1fr 1fr;gap:8px;align-items:center;padding:5px 0;border-bottom:1px solid var(--linie)}
-.liste .nr{font-weight:650;line-height:1.15}
-.liste .nr small{display:block;font-weight:400;font-size:13px;color:var(--leise)}
-.liste .heute .nr,.liste .heute .nr small{color:var(--akzent)}
-.liste .heute .nr{box-shadow:-10px 0 0 var(--bg),-13px 0 0 var(--akzent)}
+.liste li{display:grid;grid-template-columns:42px 1fr 1fr;gap:8px;align-items:center;margin:0 -18px;padding:5px 18px;border-bottom:1px solid var(--linie)}
+.liste .nr{font:400 21px/1.1 var(--serif)}
+.liste .nr small{display:block;font:13px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--leise)}
+.liste .heute{background:var(--flaeche)}
 .klein{display:flex;align-items:center;gap:8px;min-height:48px;padding:4px 6px;border:0;border-radius:10px;background:none;text-align:left;font-size:15px;line-height:1.2}
 .klein .kreis{width:26px;height:26px;border-width:2px;color:var(--leise)}
 .klein .kreis svg{width:16px;height:16px;stroke-width:3.5}
 .klein[aria-pressed=true]{color:var(--leise)}
 .klein[aria-pressed=true] .kreis{background:var(--gelesen);border-color:var(--gelesen);color:#fff}
 
-.karte{margin-top:16px;padding:18px 20px;border-radius:20px;background:var(--flaeche);border:1px solid var(--linie)}
+.karte{margin-top:16px;padding:18px 18px;border-radius:6px;background:var(--flaeche);border:3px solid var(--blei)}
+.karte .knopf:not(.voll){background:none;border-color:var(--leise)}
 .karte p{margin-top:4px}
-.frage{font-size:24px;line-height:1.3;margin:6px 0 20px}
+.frage{font-size:25px;line-height:1.3;margin:6px 0 20px}
 .frage:focus{outline:none}
-.antwort{display:block;width:100%;min-height:54px;padding:13px 16px;margin-bottom:10px;border-radius:14px;border:1px solid var(--linie);background:var(--flaeche);text-align:left}
+.antwort{display:block;width:100%;min-height:54px;padding:13px 16px;margin-bottom:10px;border-radius:6px;border:1px solid var(--linie);background:var(--flaeche);text-align:left}
 .antwort:disabled,.platz:disabled{cursor:default;color:var(--text)}
 .richtig,.richtig:disabled{background:var(--morgen);color:var(--morgen-text);border-color:var(--morgen)}
-.daneben,.daneben:disabled{background:var(--abend);color:var(--abend-text);border-color:var(--abend)}
+.daneben,.daneben:disabled{background:var(--falsch);color:var(--falsch-text);border-color:var(--falsch)}
 .zeilen{list-style:none;margin:0 0 18px;padding:0}
 .zeilen li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--linie)}
 .zeilen small{grid-column:2;font-size:14px;color:var(--leise)}
-.platz{width:100%;min-height:46px;padding:8px 12px;border-radius:10px;border:1.5px dashed var(--leise);background:none;text-align:left}
+.platz{width:100%;min-height:46px;padding:8px 12px;border-radius:6px;border:1.5px dashed var(--leise);background:none;text-align:left}
 .platz.belegt{border-style:solid;background:var(--flaeche)}
 .platz.richtig{background:var(--morgen)}
-.platz.daneben{background:var(--abend)}
+.platz.daneben{background:var(--falsch)}
 .vorrat{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
-.vorrat button{min-height:46px;padding:9px 14px;border-radius:12px;border:1px solid var(--linie);background:var(--flaeche);text-align:left}
+.vorrat button{min-height:46px;padding:9px 14px;border-radius:6px;border:1px solid var(--linie);background:var(--flaeche);text-align:left}
 .vorrat button:disabled{opacity:.3}
 .stand{width:100%;border-collapse:collapse;margin:18px 0}
 .stand td{padding:10px 0;border-bottom:1px solid var(--linie)}
 .stand td:last-child{text-align:right}
 
-textarea{display:block;width:100%;min-height:104px;padding:12px 14px;margin-top:8px;font:inherit;line-height:1.5;color:inherit;border:1px solid var(--linie);border-radius:12px;background:var(--flaeche);resize:vertical}
+textarea{display:block;width:100%;min-height:104px;padding:12px 14px;margin-top:8px;font:inherit;line-height:1.5;color:inherit;border:1px solid var(--linie);border-radius:6px;background:#1e2a4e;resize:vertical}
 .feld{display:block;margin-top:20px;font-weight:650}
 .kalkopf{display:flex;align-items:center;gap:8px;margin-top:14px}
 .kalkopf h2{flex:1}
 .kal{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;margin:8px 0 22px;text-align:center}
 .kal span{padding:4px 0;font-size:13px;color:var(--leise)}
-.kal button{position:relative;height:44px;padding:0 0 6px;border:0;border-radius:12px;background:none}
+.kal button{position:relative;height:44px;padding:0 0 6px;border:0;border-radius:14px 14px 3px 3px;background:none}
 .kal .istheute{font-weight:700;color:var(--akzent)}
 .kal .voll{background:var(--morgen);color:var(--morgen-text)}
 .kal .voll::after{content:"";position:absolute;left:50%;bottom:6px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:currentColor}
@@ -119,7 +124,7 @@ textarea{display:block;width:100%;min-height:104px;padding:12px 14px;margin-top:
 .notiz{display:block;width:100%;padding:12px 0;border:0;border-bottom:1px solid var(--linie);background:none;text-align:left}
 .notiz span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--leise)}
 
-nav{position:fixed;inset:auto 0 0;background:var(--flaeche);border-top:1px solid var(--linie);padding-bottom:env(safe-area-inset-bottom)}
+nav{position:fixed;inset:auto 0 0;background:#0f1730;padding-bottom:env(safe-area-inset-bottom)}
 nav div{display:flex;max-width:560px;margin:0 auto}
 nav button{position:relative;flex:1 1 0;min-width:0;padding:0;min-height:62px;border:0;background:none;color:var(--leise);font-size:clamp(11px,3.4vw,13px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
 #zahl{position:absolute;top:5px;left:calc(50% + 6px);min-width:19px;padding:0 5px;border-radius:10px;background:var(--akzent);color:var(--auf-akzent);font-size:12px;line-height:19px;font-weight:650}
@@ -134,10 +139,10 @@ nav button{position:relative;flex:1 1 0;min-width:0;padding:0;min-height:62px;bo
 nav button:focus-visible{outline-offset:-4px}
 nav button[aria-current]{color:var(--akzent);font-weight:650}
 
-dialog{max-width:min(400px,calc(100vw - 36px));border:0;border-radius:20px;padding:22px;background:var(--flaeche);color:var(--text)}
+dialog{max-width:min(400px,calc(100vw - 36px));border:3px solid var(--blei);border-radius:6px;padding:22px;background:var(--flaeche);color:var(--text)}
 dialog::backdrop{background:rgba(8,11,22,.55)}
 dialog .reihe{justify-content:flex-end;margin-top:20px}
-#meldung{position:fixed;left:18px;right:18px;bottom:calc(78px + env(safe-area-inset-bottom));max-width:524px;margin:0 auto;padding:13px 16px;border-radius:12px;background:var(--text);color:var(--bg)}
+#meldung{position:fixed;left:18px;right:18px;bottom:calc(78px + env(safe-area-inset-bottom));max-width:524px;margin:0 auto;padding:13px 16px;border-radius:6px;background:var(--text);color:var(--bg)}
 </style>
 </head>
 <body>
@@ -238,7 +243,8 @@ const quizOffen = i => fragenZu([TAGE[i].morgens, TAGE[i].abends]).some(f => !(f
 const zu = k => !stand.gelesen.has(k) && quizOffen(parseInt(k));
 function karte(i, x) {
   const k = i + x, ref = x === "m" ? TAGE[i].morgens : TAGE[i].abends;
-  return `<button class="lesung ${x}" data-k="${k}" aria-pressed="${stand.gelesen.has(k)}"><span><small>${x === "m" ? "Morgens" : "Abends"}</small><b>${lang(ref)}</b></span>${zu(k) ? SCHLOSS : HAKEN}</button>`;
+const [b, kap] = teile(ref), buch = BUECHER[b], n = Math.max(8, ...buch.split(" ").map(w => w.length));
+  return `<button class="lesung ${x}" data-k="${k}" aria-pressed="${stand.gelesen.has(k)}"><span class="s1"></span><span class="s2"></span><span class="text"><small>${x === "m" ? "Morgens" : "Abends"}</small><b style="--n:${n}">${buch}</b><b>${kap}</b></span><span class="unten">${zu(k) ? SCHLOSS : HAKEN}</span></button>`;
 }
 function tagKopf(bis) {
   return `<div class="tag"><div><p class="leise">${iso(gezeigt) === iso(heute()) ? "Heute, " : ""}${fmt(gezeigt, { weekday: "long" })}</p><h1>${fmt(gezeigt, { day: "numeric", month: "long" })}</h1></div>
@@ -252,14 +258,19 @@ function zeigeHeute() {
   let s = tagKopf(letzter);
   ids.forEach((i, nr) => {
     if (nr) s += `<h2 class="zusatz">Dazu die Lesungen vom 29. Februar</h2>`;
-    s += karte(i, "m") + karte(i, "a");
+    s += `<div class="fenster">${karte(i, "m")}${karte(i, "a")}</div>`;
   });
   if (ids.some(i => zu(i + "m") || zu(i + "a"))) s += `<div class="hinweis"><span>Abhaken kannst du nach dem Quiz zu diesem Tag.</span><button class="knopf" data-a="zumQuiz">Zum Quiz</button></div>`;
   if (!ids.length) s += gezeigt < erster
     ? `<div class="hinweis"><span>Dein Plan beginnt am ${fmt(erster, { day: "numeric", month: "long", year: "numeric" })}.</span><button class="knopf" data-a="zumstart">Ansehen</button></div>`
     : `<div class="hinweis"><span>Dein Leseplan ist zu Ende.</span><button class="knopf" data-a="neu">Neu beginnen</button></div>`;
   if (!istHeute) s += `<div class="reihe"><button class="knopf" data-a="heute">Zurück zu heute</button></div>`;
-  s += `<div class="block"><div class="zeile"><h2>Fortschritt</h2><span>${Math.floor(n / GESAMT * 100)} %</span></div><div class="balken"><i style="width:${n / GESAMT * 100}%"></i></div><p class="leise">${n} von ${GESAMT} Lesungen</p></div>`;
+// Monatsbild: je Tag zwei Scheiben, die mit dem Haken aufleuchten
+  if (ids.length) {
+    const tage = TAGE.map((_, i) => i).filter(i => mKey(termine[i]) === mKey(gezeigt)), da = (i, x) => stand.gelesen.has(i + x);
+    const voll = tage.reduce((a, i) => a + da(i, "m") + da(i, "a"), 0);
+    s += `<div class="block"><div class="zeile"><h2>Dein ${fmt(gezeigt, { month: "long" })}</h2><span>${voll} von ${tage.length * 2}</span></div><div class="mosaik" aria-hidden="true">${tage.map(i => `<span><i class="${da(i, "m") ? "m" : ""}"></i><i class="${da(i, "a") ? "a" : ""}"></i></span>`).join("")}</div><p class="leise">Im ganzen Jahr ${n} von ${GESAMT} Lesungen, ${Math.floor(n / GESAMT * 100)} %</p></div>`;
+  }
   if (offen.length) s += `<div class="block hinweis"><span>${offen.length === 1 ? "1 frühere Lesung ist" : offen.length + " frühere Lesungen sind"} noch offen.</span><button class="knopf" data-a="nachholen">Nachholen</button></div>`;
   return s;
 }
